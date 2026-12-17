@@ -1,0 +1,31 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# Node.js
+node_modules/
+dist/
+coverage/
+.npm/
+
+# Build artifacts
+build/
+
+# IDE and operating system
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

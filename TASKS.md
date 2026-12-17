@@ -1,105 +1,64 @@
-# TASKS.md — CloudPilot AI Implementation Task List
+# TASKS.md — CloudPilot AI
 
-**Last updated:** Phase 0 — Architecture complete
-**Current phase:** Phase 1 — Project Foundation (ready to start)
+**Last updated:** T2.2 complete — Phase 2 finished
+**Current phase:** Phase 3 — Infrastructure Cost Estimator (T3.1 next)
 
-For full task descriptions, acceptance criteria, and test requirements, see `docs/DEVELOPMENT_ROADMAP.md`.
+**Verified backend test total:** 189 passed (25 T1.1 + 50 T1.2 + 50 T1.3 + 64 T2.1).
+**Verified frontend test total (T1.4 + T2.2):** 27 passed across 8 files.
 
 ---
 
-## Phase 0 — Architecture and Project Specification
+## Phase 1 — Foundation
 
 | ID | Task | Status |
 |---|---|---|
-| T0.1 | Write AGENTS.md | ✅ COMPLETE |
-| T0.2 | Write ARCHITECTURE.md | ✅ COMPLETE |
-| T0.3 | Write DECISIONS.md | ✅ COMPLETE |
-| T0.4 | Write PROJECT_CONTEXT.md | ✅ COMPLETE |
-| T0.5 | Write docs/REQUIREMENTS.md | ✅ COMPLETE |
-| T0.6 | Write docs/SYSTEM_DESIGN.md | ✅ COMPLETE |
-| T0.7 | Write docs/DATABASE_DESIGN.md | ✅ COMPLETE |
-| T0.8 | Write docs/API_DOCUMENTATION.md | ✅ COMPLETE |
-| T0.9 | Write docs/DEVELOPMENT_ROADMAP.md | ✅ COMPLETE |
-| T0.10 | Write docs/TESTING_STRATEGY.md | ✅ COMPLETE |
-| T0.11 | Write docs/DEPLOYMENT.md | ✅ COMPLETE |
-| T0.12 | Write README.md | ✅ COMPLETE |
-| T0.13 | Write DEVELOPMENT_LOG.md | ✅ COMPLETE |
-| T0.14 | Write docs/handoffs/LATEST_HANDOFF.md | ✅ COMPLETE |
-| T0.15 | Initialize Git repository and commit Phase 0 | ✅ COMPLETE |
-
----
-
-## Phase 1 — Project Foundation and Synthetic Data
-
-| ID | Task | Status | Dependencies |
-|---|---|---|---|
-| T1.1 | Backend project scaffold (FastAPI + health endpoint) | ⬜ NOT STARTED | None |
-| T1.2 | Pricing catalog JSON files | ⬜ NOT STARTED | T1.1 |
-| T1.3 | Data repository layer (abstract + JSON concrete) | ⬜ NOT STARTED | T1.2 |
-| T1.4 | Synthetic data generator | ⬜ NOT STARTED | T1.3 |
-| T1.5 | Frontend project scaffold (React + Vite + Tailwind) | ⬜ NOT STARTED | None |
+| T1.1 | Backend scaffold (FastAPI + health endpoint + settings) | ✅ COMPLETE |
+| T1.2 | Pricing catalog JSON files (5 EC2 types, 4 Lambda configs, 6 S3 classes, 3 RDS configs) | ✅ COMPLETE |
+| T1.3 | Synthetic dataset (1 account, 7 resources, 90 days, 630 billing / 450 utilization records) + 6-function JSON loader | ✅ COMPLETE |
+| T1.4 | Frontend scaffold (React + Vite + TypeScript + Tailwind, routing, 3 placeholder pages, synthetic-data badge) | ✅ COMPLETE |
 
 ---
 
 ## Phase 2 — Cloud Cost Optimizer
 
-| ID | Task | Status | Dependencies |
-|---|---|---|---|
-| T2.1 | Domain Pydantic schemas | ⬜ NOT STARTED | T1.1 |
-| T2.2 | Cost aggregation engine | ⬜ NOT STARTED | T2.1 |
-| T2.3 | Idle and underutilization detectors | ⬜ NOT STARTED | T2.1 |
-| T2.4 | Spike detector | ⬜ NOT STARTED | T2.1 |
-| T2.5 | Savings calculator and recommendation prioritizer | ⬜ NOT STARTED | T2.3, T2.4 |
-| T2.6 | Optimizer services and API routes | ⬜ NOT STARTED | T2.2, T2.5 |
-| T2.7 | Optimizer frontend (Overview + Optimization pages) | ⬜ NOT STARTED | T2.6, T1.5 |
+| ID | Task | Status |
+|---|---|---|
+| T2.1 | Cost analysis service + API routes (dashboard + optimizer) | ✅ COMPLETE |
+| T2.2 | Extend existing frontend: Overview + Optimization pages (build on T1.4 scaffold) | ✅ COMPLETE |
 
 ---
 
 ## Phase 3 — Infrastructure Cost Estimator
 
-| ID | Task | Status | Dependencies |
-|---|---|---|---|
-| T3.1 | Pricing engine and estimator base class | ⬜ NOT STARTED | T1.3 |
-| T3.2 | Lambda and EC2 estimators | ⬜ NOT STARTED | T3.1 |
-| T3.3 | Comparison engine, service, and API routes | ⬜ NOT STARTED | T3.2 |
-| T3.4 | Estimator frontend | ⬜ NOT STARTED | T3.3, T1.5 |
+| ID | Task | Status |
+|---|---|---|
+| T3.1 | Estimator service + API routes | ⬜ NOT STARTED |
+| T3.2 | Extend existing frontend: Estimator page (build on T1.4 scaffold) | ⬜ NOT STARTED |
 
 ---
 
-## Phase 4 — Machine Learning Integration
+## Phase 4 — ML (Deferred — Evaluate Before Starting)
 
-| ID | Task | Status | Dependencies |
-|---|---|---|---|
-| T4.1 | Anomaly detection training pipeline | ⬜ NOT STARTED | T1.4 |
-| T4.2 | Anomaly API route | ⬜ NOT STARTED | T4.1 |
-| T4.3 | Forecasting pipeline (Prophet + linear fallback) | ⬜ NOT STARTED | T1.4 |
-| T4.4 | Forecast API route and frontend charts | ⬜ NOT STARTED | T4.3, T2.7 |
+| ID | Task | Status |
+|---|---|---|
+| T4.1 | Anomaly detection (evaluate if justified over spike detector) | ⬜ DEFERRED |
+| T4.2 | Forecasting (evaluate if justified over linear trend) | ⬜ DEFERRED |
 
 ---
 
-## Phase 5 — Frontend Completion
+## Phase 5 — Polish, Testing, Docker
 
-| ID | Task | Status | Dependencies |
-|---|---|---|---|
-| T5.1 | UI polish, responsiveness, all states | ⬜ NOT STARTED | T2.7, T3.4, T4.4 |
-
----
-
-## Phase 6 — Testing, Dockerization and Deployment
-
-| ID | Task | Status | Dependencies |
-|---|---|---|---|
-| T6.1 | Backend test coverage to 80% | ⬜ NOT STARTED | All Phase 2–4 tasks |
-| T6.2 | Frontend test coverage | ⬜ NOT STARTED | T5.1 |
-| T6.3 | Docker and Docker Compose | ⬜ NOT STARTED | T6.1, T6.2 |
-| T6.4 | README and final documentation | ⬜ NOT STARTED | T6.3 |
+| ID | Task | Status |
+|---|---|---|
+| T5.1 | UI polish and responsive layout | ⬜ NOT STARTED |
+| T5.2 | Fill test coverage gaps | ⬜ NOT STARTED |
+| T5.3 | Dockerfiles and docker-compose.yml | ⬜ NOT STARTED |
+| T5.4 | Final README and documentation review | ⬜ NOT STARTED |
 
 ---
 
-## Notes for Agents
+## Rules
 
-- Always check this file before starting work.
-- Mark your task IN PROGRESS before writing code.
-- Mark your task COMPLETE only after all acceptance criteria and tests pass.
-- If blocked, mark BLOCKED and explain in DEVELOPMENT_LOG.md.
-- Do not start a task whose dependencies are not COMPLETE.
+- Mark IN PROGRESS before starting. Mark COMPLETE only when tests pass.
+- Do not start a task whose dependencies are incomplete.
+- If blocked, record the reason in DEVELOPMENT_LOG.md.

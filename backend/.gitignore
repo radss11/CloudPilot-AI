@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment files — NEVER commit .env
+.env
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# ML model artifacts (large binary files — regenerated on demand)
+ml/models/*.pkl
+
+# IDE
+.idea/
+.vscode/
+*.swp

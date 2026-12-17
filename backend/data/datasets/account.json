@@ -1,0 +1,9 @@
+{
+  "account_id": "acc_demo_001",
+  "account_name": "CloudPilot Demo Account",
+  "provider": "aws",
+  "region": "ap-south-1",
+  "environment": "production",
+  "created_at": "2024-01-01",
+  "is_synthetic": true
+}

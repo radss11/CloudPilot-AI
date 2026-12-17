@@ -1,0 +1,43 @@
+{
+  "catalog_id": "lambda_pricing",
+  "version": "1.0.0",
+  "effective_date": "2025-01-01",
+  "region": "ap-south-1",
+  "currency": "USD",
+  "disclaimer": "These are illustrative demo values for portfolio use only. Not official AWS prices. Verify current pricing at https://aws.amazon.com/lambda/pricing/",
+  "notes": [
+    "Compute charge applies to the total GB-seconds consumed.",
+    "GB-seconds = (invocations × duration_seconds × memory_gb).",
+    "Request charge is per million invocations.",
+    "Free tier (1M requests + 400,000 GB-seconds per month) is not applied in these estimates — assumes production account with existing usage.",
+    "Provisioned concurrency and additional services (e.g. API Gateway) are billed separately."
+  ],
+  "compute_per_gb_second_usd": 0.0000166667,
+  "requests_per_million_usd": 0.20,
+  "configurations": [
+    {
+      "memory_mb": 128,
+      "memory_gb": 0.125,
+      "use_case": "Lightweight event handlers, simple transforms",
+      "typical_max_duration_ms": 3000
+    },
+    {
+      "memory_mb": 512,
+      "memory_gb": 0.5,
+      "use_case": "Standard API handlers, moderate computation",
+      "typical_max_duration_ms": 10000
+    },
+    {
+      "memory_mb": 1024,
+      "memory_gb": 1.0,
+      "use_case": "Data processing, image handling, heavier APIs",
+      "typical_max_duration_ms": 30000
+    },
+    {
+      "memory_mb": 2048,
+      "memory_gb": 2.0,
+      "use_case": "Memory-intensive tasks, large payload processing",
+      "typical_max_duration_ms": 60000
+    }
+  ]
+}

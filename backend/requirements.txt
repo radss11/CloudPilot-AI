@@ -1,0 +1,32 @@
+# CloudPilot AI — Backend Runtime Dependencies
+# Pin to known-compatible versions. Update deliberately, not automatically.
+#
+# INSTALL ORDER BY PHASE:
+#   Phase 1 (now):   pip install fastapi uvicorn pydantic pydantic-settings python-dotenv
+#   Phase 2 (later): add pandas, numpy
+#   Phase 4 (later): add scikit-learn, prophet  ← requires a C++ compiler; see docs/DEPLOYMENT.md
+#
+# To install all at once (e.g. in Docker):  pip install -r requirements.txt
+
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Configuration and validation
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# Environment variable loading
+python-dotenv==1.0.1
+
+# ── Phase 2+ (data processing) ────────────────────────────────────────────────
+# Not required until Phase 2. Install when beginning Task T2.1.
+pandas==2.2.2
+numpy==1.26.4
+
+# ── Phase 4+ (machine learning) ───────────────────────────────────────────────
+# Prophet requires a C++ compiler (gcc/build-essential on Linux, Xcode CLT on macOS).
+# Not required until Phase 4. Install when beginning Task T4.1.
+# See docs/DEPLOYMENT.md for platform-specific notes.
+scikit-learn==1.4.2
+prophet==1.1.5

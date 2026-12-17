@@ -1,258 +1,109 @@
 # DECISIONS.md — Architecture Decision Records
 
-Each record documents a technical decision, the alternatives considered, and the rationale.
-Agents must not change these decisions without an explicit instruction from the project owner.
+Each record documents a confirmed technical decision and its rationale.
 
 ---
 
-## ADR-001: TypeScript over plain JavaScript for the frontend
+## ADR-001: TypeScript for the frontend
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** Use TypeScript with strict mode enabled for all frontend code.
-
-**Alternatives considered:**
-- Plain JavaScript — simpler setup but no compile-time type safety.
-- TypeScript — stricter, catches API shape mismatches at build time.
-
-**Rationale:**
-The frontend consumes structured API responses with financial data. Type mismatches between API
-responses and UI components cause subtle bugs that are hard to trace. TypeScript's strict mode
-catches these at compile time. For a portfolio project, TypeScript also signals production-grade
-engineering judgment. The added setup cost (tsconfig, type definitions) is minimal in a Vite project.
-
-**Consequences:** All frontend files use `.tsx` or `.ts`. Third-party packages without type
-definitions must include `@types/` packages or have local declaration files.
+**Decision:** Use TypeScript strict mode for all frontend code.
+**Rationale:** Catches API shape mismatches at compile time. Signals production-grade
+judgment in a portfolio project. Minimal setup cost with Vite.
 
 ---
 
-## ADR-002: Tailwind CSS over CSS Modules or plain CSS
-
-**Status:** Accepted
-**Date:** Phase 0
+## ADR-002: Tailwind CSS
 
 **Decision:** Use Tailwind CSS for all styling.
-
-**Alternatives considered:**
-- Plain CSS — full control, no build dependency, but verbose and hard to keep consistent.
-- CSS Modules — good scoping, but requires separate files and class name management.
-- Styled Components — runtime CSS-in-JS, adds bundle weight, hydration complexity.
-- Tailwind CSS — utility-first, design token consistency enforced by the config, minimal custom CSS needed.
-
-**Rationale:**
-The UI requires a consistent dark theme, a defined color palette, and responsive card layouts.
-Tailwind enforces these through a central config file. The result is a consistent design system
-without a large custom CSS codebase. The dark theme is handled with Tailwind's `dark:` variant
-and a `class` strategy on the root element. For a FinOps dashboard this removes significant
-styling complexity.
-
-**Consequences:** `tailwind.config.ts` defines the custom color palette (primary blues, success
-greens, warning ambers, danger reds). No inline `style` attributes for layout or color — all
-styling uses Tailwind utility classes.
+**Rationale:** Consistent dark theme and card layouts without a large custom CSS codebase.
+Theme tokens (colors, spacing) defined in `tailwind.config.ts`.
 
 ---
 
-## ADR-003: Single FastAPI application, not microservices
+## ADR-003: FastAPI monolith — no microservices
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** The backend is one FastAPI application with internal module separation.
-
-**Alternatives considered:**
-- Microservices (separate services for optimizer, estimator, ML) — independent scaling but
-  extreme operational overhead for a portfolio project.
-- Monolithic Flask app — simpler but no async support, weaker validation, no auto docs.
-- FastAPI monolith with internal modules — async support, Pydantic validation, OpenAPI docs,
-  still allows logical separation without operational complexity.
-
-**Rationale:**
-The project does not have scaling requirements that justify microservices. The added complexity
-(inter-service communication, separate deployments, distributed tracing) would obscure the
-actual FinOps logic and make the project harder to run. A well-structured FastAPI monolith
-with clear internal module boundaries provides the same logical separation with none of the
-operational overhead. The structure is designed so individual modules can be extracted later
-if needed.
-
-**Consequences:** One `uvicorn` process serves all endpoints. Routers are organized by domain.
-Internal services communicate through direct Python function calls, not HTTP.
+**Decision:** One FastAPI application with internal module separation.
+**Rationale:** No scaling requirement justifies microservices. A single process with
+organized folders provides the same logical separation with far less operational overhead.
 
 ---
 
-## ADR-004: Prophet for time-series forecasting
+## ADR-004: Simple JSON data loading — no repository pattern
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** Use Facebook Prophet for cost forecasting.
-
-**Alternatives considered:**
-- ARIMA/SARIMA (statsmodels) — powerful but requires manual stationarity checks, complex
-  hyperparameter tuning, and handles seasonality less gracefully.
-- Exponential Smoothing (Holt-Winters) — simpler, good for seasonal data, but less expressive.
-- Prophet — handles multiple seasonalities, missing data, and outliers well; produces
-  prediction intervals; minimal configuration required; well-suited for monthly billing data.
-- Simple linear regression — appropriate only for monotonically trending data without seasonality.
-
-**Rationale:**
-Cloud billing data typically has weekly and monthly seasonality, occasional spikes, and
-holiday effects. Prophet handles all of these without manual tuning. It produces interpretable
-components (trend, seasonality, holiday effects) and uncertainty intervals. For a portfolio
-project, Prophet's explainability is a significant advantage.
-
-**Fallback:** When fewer than 90 days of daily history (or fewer than 3 months of monthly history)
-are available, the system falls back to a simple linear trend projection and labels the forecast
-`"method": "linear_fallback"`.
-
-**Consequences:** Prophet must be installed in the backend environment. Prophet's dependency on
-`pystan` or `cmdstanpy` must be managed carefully in Docker.
+**Decision:** Load JSON files with a simple `load_json()` helper. No abstract repository
+classes, no normalizer layer.
+**Rationale:** The dataset is small and static. The original repository pattern was designed
+for a future AWS SDK swap that is not in scope. Simple file loading is easier to read,
+test, and explain. If AWS integration is added later, it can be introduced at that point.
 
 ---
 
-## ADR-005: Isolation Forest for anomaly detection
+## ADR-005: Pricing catalog as JSON files
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** Use Scikit-learn's Isolation Forest for cost anomaly detection.
-
-**Alternatives considered:**
-- Z-score / standard deviation threshold — simple but assumes Gaussian distribution; cloud
-  costs are often skewed and have seasonal patterns.
-- IQR (interquartile range) fencing — robust to skew but insensitive to context (service,
-  time of month).
-- Local Outlier Factor — good for density-based anomalies but slower and less interpretable.
-- Isolation Forest — fast, works well on high-dimensional data, produces anomaly scores,
-  does not assume a distribution, handles seasonal patterns better than pure statistical methods.
-- LSTM Autoencoder — high accuracy but requires far more data and training time than
-  synthetic monthly records justify.
-
-**Rationale:**
-Isolation Forest is well-understood, available in scikit-learn, and produces an anomaly score
-that can be threshold-adjusted. It works on the feature space (service, amount, day of month,
-rolling average delta), which captures context a pure statistical method misses. It is
-explainable enough for a portfolio project.
-
-**Consequences:** Anomaly detection requires a training step on historical data. The trained
-model is serialized to `backend/ml/models/anomaly_detector.pkl`. The model is re-trained
-whenever new data is loaded. Anomaly scores are normalized to a 0–1 range; the threshold is
-configurable in `backend/config/thresholds.py`.
+**Decision:** All pricing lives in `backend/data/pricing/*.json`. No pricing values in
+Python code.
+**Rationale:** Pricing can be updated without touching application code. Files are
+readable, diffable, and versionable. All values are labelled as illustrative demo values.
 
 ---
 
-## ADR-006: Repository pattern for data access
+## ADR-006: Deterministic synthetic data
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** All data access goes through repository classes in `backend/data/repositories/`.
-
-**Alternatives considered:**
-- Direct file reads in service functions — fast to write, creates tight coupling, impossible
-  to swap data sources without touching every service.
-- ORM with SQLite — provides relational integrity, but adds a migration layer for what starts
-  as JSON files, and future AWS integration would bypass the ORM anyway.
-- Repository pattern — a consistent interface over the data source, allowing the backing
-  store (JSON files today, AWS SDK calls tomorrow) to be swapped without changing business logic.
-
-**Rationale:**
-The project requirement explicitly asks for a data abstraction layer for future AWS integration.
-The repository pattern is the standard solution. Each repository exposes a typed interface.
-The concrete implementation reads from JSON files. When AWS integration is added, a new concrete
-implementation is registered; no service or engine code changes.
-
-**Consequences:** Every new data source requires a repository class. Services import repositories,
-not data files. Repository interfaces are defined with Python abstract base classes in
-`backend/data/repositories/base.py`.
+**Decision:** Synthetic dataset is a small set of hand-crafted static JSON files.
+One account, 5–10 resources, modest spending history with deliberate patterns.
+**Rationale:** A small readable dataset is easier to understand and explain than a
+generated 7,000-record dataset. Deliberate patterns (one spike, one underutilized resource)
+are more transparent than seeded random generation.
 
 ---
 
-## ADR-007: Pricing catalog as versioned JSON files
+## ADR-007: Anomaly detection and forecasting are deferred
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** Store all pricing data in structured JSON files in `backend/data/pricing/`.
-
-**Alternatives considered:**
-- Hardcoded constants in engine files — fast initially, unmaintainable, cannot be versioned.
-- Database table — overkill for static pricing data that rarely changes.
-- AWS Pricing API — requires AWS credentials and internet access; violates the no-paid-API constraint.
-- Versioned JSON catalog — readable, diffable, versionable in Git, loadable by a PricingCatalogRepository.
-
-**Rationale:**
-Pricing data needs to be updateable without code changes. A JSON catalog loaded through the
-repository pattern satisfies both constraints: no scattered constants, and no dependency on
-external APIs. Each catalog file is versioned (`version` field, `effective_date` field).
-Every estimate response records the catalog version used so estimates can be reproduced.
-
-**Consequences:** `backend/data/pricing/` contains one JSON file per service category.
-The `PricingCatalogRepository` loads and validates these files on startup. Pricing versions
-are included in all estimation API responses.
+**Decision:** ML (anomaly detection, forecasting) is deferred to Phase 4 and is only
+included if the simpler deterministic analysis doesn't satisfy the demonstrable use case.
+**Rationale:** Isolation Forest and Prophet add significant dependency weight and
+complexity. The core value of the project — cost visibility and estimation — does not
+require ML. It will be evaluated after the core product works.
 
 ---
 
-## ADR-008: Deterministic synthetic data generation
+## ADR-008: Vitest + React Testing Library
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** The synthetic data generator uses a fixed seed and produces the same output on every run.
-
-**Rationale:**
-Random data produces meaningless recommendations (a spike that is "anomalous" in one run
-may not be in another). The generator seeds NumPy's random number generator with a configurable
-value (default: `42`). Spending patterns include deliberate anomalies, deliberate idle resources,
-deliberate underutilized resources, and deliberate seasonal patterns so that every ML and
-analysis module has meaningful data to work with.
-
-**Consequences:** `backend/data/generators/synthetic_generator.py` accepts a `seed` parameter.
-The default dataset is generated once and stored in `backend/data/datasets/`. Regenerating
-with the same seed produces identical files.
+**Decision:** Use Vitest and React Testing Library for frontend tests.
+**Rationale:** Vitest is native to Vite, shares its config, and has a Jest-compatible API.
 
 ---
 
-## ADR-009: Vitest + React Testing Library for frontend testing
+## ADR-009: Local-first, Docker optional
 
-**Status:** Accepted
-**Date:** Phase 0
-
-**Decision:** Use Vitest and React Testing Library for frontend unit and component tests.
-
-**Alternatives considered:**
-- Jest + React Testing Library — industry standard, but requires additional configuration to
-  work with Vite's ESM-based bundling.
-- Vitest + React Testing Library — purpose-built for Vite projects, shares Vite's config,
-  near-identical API to Jest, faster cold start.
-- Cypress (component mode) — good for integration tests, heavy for unit/component testing.
-- Playwright — excellent for E2E but not for component unit tests.
-
-**Rationale:**
-Vitest is the natural testing companion for Vite. It reuses the Vite config, supports ESM
-natively, and has an API compatible with Jest so examples and documentation transfer directly.
-React Testing Library ensures tests interact with components the way users do, not through
-implementation details.
-
-**Consequences:** `frontend/vitest.config.ts` configures the test environment. Test files are
-colocated with components in `__tests__` directories or use `.test.tsx` suffix.
+**Decision:** The application runs locally without Docker. Docker configuration is added
+in Phase 6 after the application is working.
+**Rationale:** Docker adds build complexity that slows development. Getting the application
+working locally first reduces friction. Docker is valuable for portfolio demonstration but
+not a development prerequisite.
 
 ---
 
-## ADR-010: Docker Compose for local development and deployment
+## ADR-010: ap-south-1 region, USD, illustrative pricing
 
-**Status:** Accepted
-**Date:** Phase 0
+**Decision:** All pricing catalog values use `ap-south-1` region and USD currency.
+Values are labelled as illustrative demo values, not official AWS prices.
+**Rationale:** A single region keeps the catalog simple. ap-south-1 is a realistic region
+for a South Asian portfolio project. All estimates must include a disclaimer.
 
-**Decision:** Use Docker Compose to orchestrate frontend and backend containers.
+---
 
-**Rationale:**
-A single `docker-compose.yml` at the repository root lets any reviewer clone and run the
-entire project with one command. It enforces consistent environments across machines. No
-AWS infrastructure is required. For portfolio purposes, this demonstrates deployment
-awareness without overengineering.
+## Decisions Removed from Original Architecture (scope reduction)
 
-**Consequences:** `backend/Dockerfile` and `frontend/Dockerfile` are written for production
-builds. A `docker-compose.yml` at the root mounts volumes for local development and uses
-environment variable substitution for configuration. No Kubernetes or ECS configuration is
-included at this stage.
+The following were in the original architecture but are removed from the approved scope:
+
+- Abstract repository base classes and concrete JSON repository implementations.
+- DataNormalizer layer.
+- Synthetic data generator with seeded random generation (replaced with hand-crafted static files).
+- Estimator registry pattern and `BaseEstimator` abstract class.
+- Separate `findings_repository.py`.
+- `structlog` structured logging (using standard `logging` module instead).
+- Forecasting evaluation metrics (MAE, RMSE, MAPE) as a separate module.
+- 20-resource synthetic dataset (reduced to 5–10 resources).
+- Extensive EC2 instance type coverage (reduced to 5 representative types).
+- All Lambda memory options (reduced to 3–4 representative configs).

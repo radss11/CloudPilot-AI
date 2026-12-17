@@ -1,0 +1,53 @@
+{
+  "catalog_id": "ec2_pricing",
+  "version": "1.0.0",
+  "effective_date": "2025-01-01",
+  "region": "ap-south-1",
+  "currency": "USD",
+  "disclaimer": "These are illustrative demo values for portfolio use only. Not official AWS prices. Verify current pricing at https://aws.amazon.com/ec2/pricing/",
+  "pricing_unit": "per hour (on-demand)",
+  "notes": [
+    "Prices are on-demand rates. Reserved and Spot pricing not included.",
+    "Data transfer and EBS storage are billed separately — see storage_gp3_per_gb_month below.",
+    "EBS gp3 storage rate applies per GB provisioned per month."
+  ],
+  "storage_gp3_per_gb_month": 0.0928,
+  "data_transfer_out_per_gb": 0.1093,
+  "configurations": [
+    {
+      "instance_type": "t3.micro",
+      "vcpu": 2,
+      "memory_gb": 1,
+      "use_case": "Very small workloads, development, low-traffic sites",
+      "hourly_rate_usd": 0.0116
+    },
+    {
+      "instance_type": "t3.small",
+      "vcpu": 2,
+      "memory_gb": 2,
+      "use_case": "Small web apps, low-traffic APIs",
+      "hourly_rate_usd": 0.0232
+    },
+    {
+      "instance_type": "t3.medium",
+      "vcpu": 2,
+      "memory_gb": 4,
+      "use_case": "General-purpose workloads, medium-traffic web apps",
+      "hourly_rate_usd": 0.0464
+    },
+    {
+      "instance_type": "t3.large",
+      "vcpu": 2,
+      "memory_gb": 8,
+      "use_case": "Medium workloads requiring more memory",
+      "hourly_rate_usd": 0.0928
+    },
+    {
+      "instance_type": "m5.large",
+      "vcpu": 2,
+      "memory_gb": 8,
+      "use_case": "Production web servers, application servers",
+      "hourly_rate_usd": 0.1120
+    }
+  ]
+}

@@ -1,0 +1,5672 @@
+[
+  {
+    "billing_id": "bill_0001",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-01",
+    "amount_usd": 1.1137,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0002",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-01",
+    "amount_usd": 1.1137,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0003",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-01",
+    "amount_usd": 1.884,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0004",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-01",
+    "amount_usd": 0.6,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0005",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-01",
+    "amount_usd": 0.138,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0006",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-01",
+    "amount_usd": 0.2907,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0007",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-01",
+    "amount_usd": 0.4703,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0008",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-02",
+    "amount_usd": 1.1142,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0009",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-02",
+    "amount_usd": 1.1142,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0010",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-02",
+    "amount_usd": 1.8849,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0011",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-02",
+    "amount_usd": 0.6003,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0012",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-02",
+    "amount_usd": 0.1381,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0013",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-02",
+    "amount_usd": 0.2908,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0014",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-02",
+    "amount_usd": 0.4706,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0015",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-03",
+    "amount_usd": 1.1148,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0016",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-03",
+    "amount_usd": 1.1148,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0017",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-03",
+    "amount_usd": 1.8859,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0018",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-03",
+    "amount_usd": 0.6006,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0019",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-03",
+    "amount_usd": 0.1381,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0020",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-03",
+    "amount_usd": 0.291,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0021",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-03",
+    "amount_usd": 0.4708,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0022",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-04",
+    "amount_usd": 1.1153,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0023",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-04",
+    "amount_usd": 1.1153,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0024",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-04",
+    "amount_usd": 1.8868,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0025",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-04",
+    "amount_usd": 0.6009,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0026",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-04",
+    "amount_usd": 0.1382,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0027",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-04",
+    "amount_usd": 0.2911,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0028",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-04",
+    "amount_usd": 0.471,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0029",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-05",
+    "amount_usd": 1.1159,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0030",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-05",
+    "amount_usd": 1.1159,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0031",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-05",
+    "amount_usd": 1.8878,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0032",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-05",
+    "amount_usd": 0.6012,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0033",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-05",
+    "amount_usd": 0.1383,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0034",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-05",
+    "amount_usd": 0.2912,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0035",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-05",
+    "amount_usd": 0.4713,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0036",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-06",
+    "amount_usd": 1.1165,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0037",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-06",
+    "amount_usd": 1.1165,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0038",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-06",
+    "amount_usd": 1.8887,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0039",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-06",
+    "amount_usd": 0.6015,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0040",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-06",
+    "amount_usd": 0.1383,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0041",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-06",
+    "amount_usd": 0.2914,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0042",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-06",
+    "amount_usd": 0.4715,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0043",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-07",
+    "amount_usd": 1.117,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0044",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-07",
+    "amount_usd": 1.117,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0045",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-07",
+    "amount_usd": 1.8897,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0046",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-07",
+    "amount_usd": 0.6018,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0047",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-07",
+    "amount_usd": 0.1384,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0048",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-07",
+    "amount_usd": 0.2915,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0049",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-07",
+    "amount_usd": 0.4717,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0050",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-08",
+    "amount_usd": 1.1176,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0051",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-08",
+    "amount_usd": 1.1176,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0052",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-08",
+    "amount_usd": 1.8906,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0053",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-08",
+    "amount_usd": 0.6021,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0054",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-08",
+    "amount_usd": 0.1385,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0055",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-08",
+    "amount_usd": 0.2917,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0056",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-08",
+    "amount_usd": 0.472,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0057",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-09",
+    "amount_usd": 1.1181,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0058",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-09",
+    "amount_usd": 1.1181,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0059",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-09",
+    "amount_usd": 1.8915,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0060",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-09",
+    "amount_usd": 0.6024,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0061",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-09",
+    "amount_usd": 0.1386,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0062",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-09",
+    "amount_usd": 0.2918,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0063",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-09",
+    "amount_usd": 0.4722,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0064",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-10",
+    "amount_usd": 1.1187,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0065",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-10",
+    "amount_usd": 1.1187,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0066",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-10",
+    "amount_usd": 1.8925,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0067",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-10",
+    "amount_usd": 0.6027,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0068",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-10",
+    "amount_usd": 0.1386,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0069",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-10",
+    "amount_usd": 0.292,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0070",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-10",
+    "amount_usd": 0.4724,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0071",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-11",
+    "amount_usd": 1.1192,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0072",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-11",
+    "amount_usd": 1.1192,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0073",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-11",
+    "amount_usd": 1.8934,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0074",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-11",
+    "amount_usd": 0.603,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0075",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-11",
+    "amount_usd": 0.1387,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0076",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-11",
+    "amount_usd": 0.2921,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0077",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-11",
+    "amount_usd": 0.4727,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0078",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-12",
+    "amount_usd": 1.1198,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0079",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-12",
+    "amount_usd": 1.1198,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0080",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-12",
+    "amount_usd": 1.8944,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0081",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-12",
+    "amount_usd": 0.6033,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0082",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-12",
+    "amount_usd": 0.1388,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0083",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-12",
+    "amount_usd": 0.2923,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0084",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-12",
+    "amount_usd": 0.4729,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0085",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-13",
+    "amount_usd": 1.1203,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0086",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-13",
+    "amount_usd": 1.1203,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0087",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-13",
+    "amount_usd": 1.8953,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0088",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-13",
+    "amount_usd": 0.6036,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0089",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-13",
+    "amount_usd": 0.1388,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0090",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-13",
+    "amount_usd": 0.2924,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0091",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-13",
+    "amount_usd": 0.4732,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0092",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-14",
+    "amount_usd": 1.1209,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0093",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-14",
+    "amount_usd": 1.1209,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0094",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-14",
+    "amount_usd": 1.8962,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0095",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-14",
+    "amount_usd": 0.6039,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0096",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-14",
+    "amount_usd": 0.1389,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0097",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-14",
+    "amount_usd": 0.2926,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0098",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-14",
+    "amount_usd": 0.4734,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0099",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-15",
+    "amount_usd": 1.1215,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0100",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-15",
+    "amount_usd": 1.1215,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0101",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-15",
+    "amount_usd": 1.8972,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0102",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-15",
+    "amount_usd": 0.6042,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0103",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-15",
+    "amount_usd": 0.139,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0104",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-15",
+    "amount_usd": 0.2927,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0105",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-15",
+    "amount_usd": 0.4736,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0106",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-16",
+    "amount_usd": 1.122,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0107",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-16",
+    "amount_usd": 1.122,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0108",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-16",
+    "amount_usd": 1.8981,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0109",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-16",
+    "amount_usd": 0.6045,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0110",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-16",
+    "amount_usd": 0.139,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0111",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-16",
+    "amount_usd": 0.2928,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0112",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-16",
+    "amount_usd": 0.4739,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0113",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-17",
+    "amount_usd": 1.1226,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0114",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-17",
+    "amount_usd": 1.1226,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0115",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-17",
+    "amount_usd": 1.8991,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0116",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-17",
+    "amount_usd": 0.6048,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0117",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-17",
+    "amount_usd": 0.1391,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0118",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-17",
+    "amount_usd": 0.293,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0119",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-17",
+    "amount_usd": 0.4741,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0120",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-18",
+    "amount_usd": 1.1231,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0121",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-18",
+    "amount_usd": 1.1231,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0122",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-18",
+    "amount_usd": 1.9,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0123",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-18",
+    "amount_usd": 0.6051,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0124",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-18",
+    "amount_usd": 0.1392,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0125",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-18",
+    "amount_usd": 0.2931,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0126",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-18",
+    "amount_usd": 0.4743,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0127",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-19",
+    "amount_usd": 1.1237,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0128",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-19",
+    "amount_usd": 1.1237,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0129",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-19",
+    "amount_usd": 1.901,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0130",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-19",
+    "amount_usd": 0.6054,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0131",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-19",
+    "amount_usd": 0.1392,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0132",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-19",
+    "amount_usd": 0.2933,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0133",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-19",
+    "amount_usd": 0.4746,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0134",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-20",
+    "amount_usd": 1.1242,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0135",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-20",
+    "amount_usd": 1.1242,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0136",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-20",
+    "amount_usd": 1.9019,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0137",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-20",
+    "amount_usd": 0.6057,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0138",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-20",
+    "amount_usd": 0.1393,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0139",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-20",
+    "amount_usd": 0.2934,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0140",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-20",
+    "amount_usd": 0.4748,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0141",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-21",
+    "amount_usd": 1.1248,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0142",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-21",
+    "amount_usd": 1.1248,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0143",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-21",
+    "amount_usd": 1.9028,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0144",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-21",
+    "amount_usd": 0.606,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0145",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-21",
+    "amount_usd": 0.1394,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0146",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-21",
+    "amount_usd": 0.2936,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0147",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-21",
+    "amount_usd": 0.475,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0148",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-22",
+    "amount_usd": 1.1254,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0149",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-22",
+    "amount_usd": 1.1254,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0150",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-22",
+    "amount_usd": 1.9038,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0151",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-22",
+    "amount_usd": 0.6063,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0152",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-22",
+    "amount_usd": 0.1394,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0153",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-22",
+    "amount_usd": 0.2937,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0154",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-22",
+    "amount_usd": 0.4753,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0155",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-23",
+    "amount_usd": 1.1259,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0156",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-23",
+    "amount_usd": 1.1259,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0157",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-23",
+    "amount_usd": 1.9047,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0158",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-23",
+    "amount_usd": 0.6066,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0159",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-23",
+    "amount_usd": 0.1395,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0160",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-23",
+    "amount_usd": 0.2939,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0161",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-23",
+    "amount_usd": 0.4755,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0162",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-24",
+    "amount_usd": 1.1265,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0163",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-24",
+    "amount_usd": 1.1265,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0164",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-24",
+    "amount_usd": 1.9057,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0165",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-24",
+    "amount_usd": 0.6069,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0166",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-24",
+    "amount_usd": 0.1396,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0167",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-24",
+    "amount_usd": 0.294,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0168",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-24",
+    "amount_usd": 0.4757,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0169",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-25",
+    "amount_usd": 1.127,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0170",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-25",
+    "amount_usd": 1.127,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0171",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-25",
+    "amount_usd": 1.9066,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0172",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-25",
+    "amount_usd": 0.6072,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0173",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-25",
+    "amount_usd": 0.1397,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0174",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-25",
+    "amount_usd": 0.2942,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0175",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-25",
+    "amount_usd": 0.476,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0176",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-26",
+    "amount_usd": 1.1276,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0177",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-26",
+    "amount_usd": 1.1276,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0178",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-26",
+    "amount_usd": 1.9076,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0179",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-26",
+    "amount_usd": 0.6075,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0180",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-26",
+    "amount_usd": 0.1397,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0181",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-26",
+    "amount_usd": 0.2943,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0182",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-26",
+    "amount_usd": 0.4762,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0183",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-27",
+    "amount_usd": 1.1281,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0184",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-27",
+    "amount_usd": 1.1281,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0185",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-27",
+    "amount_usd": 1.9085,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0186",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-27",
+    "amount_usd": 0.6078,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0187",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-27",
+    "amount_usd": 0.1398,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0188",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-27",
+    "amount_usd": 0.2944,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0189",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-27",
+    "amount_usd": 0.4764,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0190",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-28",
+    "amount_usd": 1.1287,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0191",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-28",
+    "amount_usd": 1.1287,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0192",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-28",
+    "amount_usd": 1.9094,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0193",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-28",
+    "amount_usd": 0.6081,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0194",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-28",
+    "amount_usd": 0.1399,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0195",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-28",
+    "amount_usd": 0.2946,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0196",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-28",
+    "amount_usd": 0.4767,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0197",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-29",
+    "amount_usd": 1.1293,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0198",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-29",
+    "amount_usd": 1.1293,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0199",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-29",
+    "amount_usd": 1.9104,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0200",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-29",
+    "amount_usd": 0.6084,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0201",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-29",
+    "amount_usd": 0.1399,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0202",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-29",
+    "amount_usd": 0.2947,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0203",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-29",
+    "amount_usd": 0.4769,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0204",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-30",
+    "amount_usd": 1.1298,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0205",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-30",
+    "amount_usd": 1.1298,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0206",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-30",
+    "amount_usd": 1.9113,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0207",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-30",
+    "amount_usd": 0.6087,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0208",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-30",
+    "amount_usd": 0.14,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0209",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-30",
+    "amount_usd": 0.2949,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0210",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-30",
+    "amount_usd": 0.4772,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0211",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-07-31",
+    "amount_usd": 1.1304,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0212",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-07-31",
+    "amount_usd": 1.1304,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0213",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-07-31",
+    "amount_usd": 1.9123,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0214",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-07-31",
+    "amount_usd": 0.609,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0215",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-07-31",
+    "amount_usd": 0.1401,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0216",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-07-31",
+    "amount_usd": 0.295,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0217",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-07-31",
+    "amount_usd": 0.4774,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0218",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-01",
+    "amount_usd": 1.1309,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0219",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-01",
+    "amount_usd": 1.1309,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0220",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-01",
+    "amount_usd": 1.9132,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0221",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-01",
+    "amount_usd": 0.6093,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0222",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-01",
+    "amount_usd": 0.1401,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0223",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-01",
+    "amount_usd": 0.2952,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0224",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-01",
+    "amount_usd": 0.4776,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0225",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-02",
+    "amount_usd": 1.1315,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0226",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-02",
+    "amount_usd": 1.1315,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0227",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-02",
+    "amount_usd": 1.9141,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0228",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-02",
+    "amount_usd": 0.6096,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0229",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-02",
+    "amount_usd": 0.1402,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0230",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-02",
+    "amount_usd": 0.2953,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0231",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-02",
+    "amount_usd": 0.4779,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0232",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-03",
+    "amount_usd": 1.132,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0233",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-03",
+    "amount_usd": 1.132,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0234",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-03",
+    "amount_usd": 1.9151,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0235",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-03",
+    "amount_usd": 0.6099,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0236",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-03",
+    "amount_usd": 0.1403,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0237",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-03",
+    "amount_usd": 0.2955,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0238",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-03",
+    "amount_usd": 0.4781,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0239",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-04",
+    "amount_usd": 1.1326,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0240",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-04",
+    "amount_usd": 1.1326,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0241",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-04",
+    "amount_usd": 1.916,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0242",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-04",
+    "amount_usd": 0.6102,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0243",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-04",
+    "amount_usd": 0.1403,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0244",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-04",
+    "amount_usd": 0.2956,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0245",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-04",
+    "amount_usd": 0.4783,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0246",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-05",
+    "amount_usd": 1.1332,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0247",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-05",
+    "amount_usd": 1.1332,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0248",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-05",
+    "amount_usd": 1.917,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0249",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-05",
+    "amount_usd": 0.6105,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0250",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-05",
+    "amount_usd": 0.1404,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0251",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-05",
+    "amount_usd": 0.2958,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0252",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-05",
+    "amount_usd": 0.4786,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0253",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-06",
+    "amount_usd": 1.1337,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0254",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-06",
+    "amount_usd": 1.1337,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0255",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-06",
+    "amount_usd": 1.9179,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0256",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-06",
+    "amount_usd": 0.6108,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0257",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-06",
+    "amount_usd": 0.1405,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0258",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-06",
+    "amount_usd": 0.2959,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0259",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-06",
+    "amount_usd": 0.4788,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0260",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-07",
+    "amount_usd": 1.1343,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0261",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-07",
+    "amount_usd": 1.1343,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0262",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-07",
+    "amount_usd": 1.9189,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0263",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-07",
+    "amount_usd": 0.6111,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0264",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-07",
+    "amount_usd": 0.1406,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0265",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-07",
+    "amount_usd": 0.296,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0266",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-07",
+    "amount_usd": 0.479,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0267",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-08",
+    "amount_usd": 1.1348,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0268",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-08",
+    "amount_usd": 1.1348,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0269",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-08",
+    "amount_usd": 1.9198,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0270",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-08",
+    "amount_usd": 0.6114,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0271",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-08",
+    "amount_usd": 0.1406,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0272",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-08",
+    "amount_usd": 0.2962,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0273",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-08",
+    "amount_usd": 0.4793,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0274",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-09",
+    "amount_usd": 1.1354,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0275",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-09",
+    "amount_usd": 1.1354,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0276",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-09",
+    "amount_usd": 1.9207,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0277",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-09",
+    "amount_usd": 0.6117,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0278",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-09",
+    "amount_usd": 0.1407,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0279",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-09",
+    "amount_usd": 0.2963,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0280",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-09",
+    "amount_usd": 0.4795,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0281",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-10",
+    "amount_usd": 1.1359,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0282",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-10",
+    "amount_usd": 1.1359,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0283",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-10",
+    "amount_usd": 1.9217,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0284",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-10",
+    "amount_usd": 0.612,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0285",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-10",
+    "amount_usd": 0.1408,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0286",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-10",
+    "amount_usd": 0.2965,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0287",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-10",
+    "amount_usd": 0.4797,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0288",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-11",
+    "amount_usd": 1.1365,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0289",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-11",
+    "amount_usd": 1.1365,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0290",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-11",
+    "amount_usd": 1.9226,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0291",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-11",
+    "amount_usd": 0.6123,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0292",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-11",
+    "amount_usd": 0.1408,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0293",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-11",
+    "amount_usd": 0.2966,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0294",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-11",
+    "amount_usd": 0.48,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0295",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-12",
+    "amount_usd": 1.1371,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0296",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-12",
+    "amount_usd": 1.1371,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0297",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-12",
+    "amount_usd": 1.9236,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0298",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-12",
+    "amount_usd": 0.6126,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0299",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-12",
+    "amount_usd": 0.1409,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0300",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-12",
+    "amount_usd": 0.2968,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0301",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-12",
+    "amount_usd": 0.4802,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0302",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-13",
+    "amount_usd": 1.1376,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0303",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-13",
+    "amount_usd": 1.1376,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0304",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-13",
+    "amount_usd": 1.9245,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0305",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-13",
+    "amount_usd": 0.6129,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0306",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-13",
+    "amount_usd": 0.141,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0307",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-13",
+    "amount_usd": 0.2969,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0308",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-13",
+    "amount_usd": 0.4804,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0309",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-14",
+    "amount_usd": 1.1382,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0310",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-14",
+    "amount_usd": 1.1382,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0311",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-14",
+    "amount_usd": 1.9254,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0312",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-14",
+    "amount_usd": 0.6132,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0313",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-14",
+    "amount_usd": 0.141,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0314",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-14",
+    "amount_usd": 0.2971,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0315",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-14",
+    "amount_usd": 0.4807,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0316",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-15",
+    "amount_usd": 1.1387,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0317",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-15",
+    "amount_usd": 1.1387,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0318",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-15",
+    "amount_usd": 1.9264,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0319",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-15",
+    "amount_usd": 0.6135,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0320",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-15",
+    "amount_usd": 0.1411,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0321",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-15",
+    "amount_usd": 0.2972,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0322",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-15",
+    "amount_usd": 0.4809,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0323",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-16",
+    "amount_usd": 1.1393,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0324",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-16",
+    "amount_usd": 1.1393,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0325",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-16",
+    "amount_usd": 1.9273,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0326",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-16",
+    "amount_usd": 0.6138,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0327",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-16",
+    "amount_usd": 0.1412,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0328",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-16",
+    "amount_usd": 0.2974,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0329",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-16",
+    "amount_usd": 0.4812,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0330",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-17",
+    "amount_usd": 1.1398,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0331",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-17",
+    "amount_usd": 1.1398,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0332",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-17",
+    "amount_usd": 1.9283,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0333",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-17",
+    "amount_usd": 0.6141,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0334",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-17",
+    "amount_usd": 0.1412,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0335",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-17",
+    "amount_usd": 0.2975,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0336",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-17",
+    "amount_usd": 0.4814,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0337",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-18",
+    "amount_usd": 1.1404,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0338",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-18",
+    "amount_usd": 1.1404,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0339",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-18",
+    "amount_usd": 1.9292,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0340",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-18",
+    "amount_usd": 0.6144,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0341",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-18",
+    "amount_usd": 0.1413,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0342",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-18",
+    "amount_usd": 0.2976,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0343",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-18",
+    "amount_usd": 0.4816,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0344",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-19",
+    "amount_usd": 4.5638,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0345",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-19",
+    "amount_usd": 1.141,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0346",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-19",
+    "amount_usd": 1.9302,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0347",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-19",
+    "amount_usd": 0.6147,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0348",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-19",
+    "amount_usd": 0.1414,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0349",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-19",
+    "amount_usd": 0.2978,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0350",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-19",
+    "amount_usd": 0.4819,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0351",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-20",
+    "amount_usd": 4.566,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0352",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-20",
+    "amount_usd": 1.1415,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0353",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-20",
+    "amount_usd": 1.9311,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0354",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-20",
+    "amount_usd": 0.615,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0355",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-20",
+    "amount_usd": 0.1414,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0356",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-20",
+    "amount_usd": 0.2979,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0357",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-20",
+    "amount_usd": 0.4821,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0358",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-21",
+    "amount_usd": 4.5683,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0359",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-21",
+    "amount_usd": 1.1421,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0360",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-21",
+    "amount_usd": 1.932,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0361",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-21",
+    "amount_usd": 0.6153,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0362",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-21",
+    "amount_usd": 0.1415,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0363",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-21",
+    "amount_usd": 0.2981,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0364",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-21",
+    "amount_usd": 0.4823,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0365",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-22",
+    "amount_usd": 1.1426,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0366",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-22",
+    "amount_usd": 1.1426,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0367",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-22",
+    "amount_usd": 1.933,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0368",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-22",
+    "amount_usd": 0.6156,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0369",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-22",
+    "amount_usd": 0.1416,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0370",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-22",
+    "amount_usd": 0.2982,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0371",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-22",
+    "amount_usd": 0.4826,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0372",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-23",
+    "amount_usd": 1.1432,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0373",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-23",
+    "amount_usd": 1.1432,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0374",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-23",
+    "amount_usd": 1.9339,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0375",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-23",
+    "amount_usd": 0.6159,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0376",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-23",
+    "amount_usd": 0.1417,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0377",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-23",
+    "amount_usd": 0.2984,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0378",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-23",
+    "amount_usd": 0.4828,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0379",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-24",
+    "amount_usd": 1.1437,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0380",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-24",
+    "amount_usd": 1.1437,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0381",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-24",
+    "amount_usd": 1.9349,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0382",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-24",
+    "amount_usd": 0.6162,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0383",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-24",
+    "amount_usd": 0.1417,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0384",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-24",
+    "amount_usd": 0.2985,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0385",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-24",
+    "amount_usd": 0.483,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0386",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-25",
+    "amount_usd": 1.1443,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0387",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-25",
+    "amount_usd": 1.1443,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0388",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-25",
+    "amount_usd": 1.9358,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0389",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-25",
+    "amount_usd": 0.6165,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0390",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-25",
+    "amount_usd": 0.1418,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0391",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-25",
+    "amount_usd": 0.2987,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0392",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-25",
+    "amount_usd": 0.4833,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0393",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-26",
+    "amount_usd": 1.1448,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0394",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-26",
+    "amount_usd": 1.1448,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0395",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-26",
+    "amount_usd": 1.9368,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0396",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-26",
+    "amount_usd": 0.6168,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0397",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-26",
+    "amount_usd": 0.1419,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0398",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-26",
+    "amount_usd": 0.2988,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0399",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-26",
+    "amount_usd": 0.4835,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0400",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-27",
+    "amount_usd": 1.1454,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0401",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-27",
+    "amount_usd": 1.1454,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0402",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-27",
+    "amount_usd": 1.9377,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0403",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-27",
+    "amount_usd": 0.6171,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0404",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-27",
+    "amount_usd": 0.1419,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0405",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-27",
+    "amount_usd": 0.299,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0406",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-27",
+    "amount_usd": 0.4837,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0407",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-28",
+    "amount_usd": 1.146,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0408",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-28",
+    "amount_usd": 1.146,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0409",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-28",
+    "amount_usd": 1.9386,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0410",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-28",
+    "amount_usd": 0.6174,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0411",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-28",
+    "amount_usd": 0.142,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0412",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-28",
+    "amount_usd": 0.2991,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0413",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-28",
+    "amount_usd": 0.484,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0414",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-29",
+    "amount_usd": 1.1465,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0415",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-29",
+    "amount_usd": 1.1465,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0416",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-29",
+    "amount_usd": 1.9396,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0417",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-29",
+    "amount_usd": 0.6177,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0418",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-29",
+    "amount_usd": 0.1421,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0419",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-29",
+    "amount_usd": 0.2992,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0420",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-29",
+    "amount_usd": 0.4842,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0421",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-30",
+    "amount_usd": 1.1471,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0422",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-30",
+    "amount_usd": 1.1471,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0423",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-30",
+    "amount_usd": 1.9405,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0424",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-30",
+    "amount_usd": 0.618,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0425",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-30",
+    "amount_usd": 0.1421,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0426",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-30",
+    "amount_usd": 0.2994,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0427",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-30",
+    "amount_usd": 0.4844,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0428",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-08-31",
+    "amount_usd": 1.1476,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0429",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-08-31",
+    "amount_usd": 1.1476,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0430",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-08-31",
+    "amount_usd": 1.9415,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0431",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-08-31",
+    "amount_usd": 0.6183,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0432",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-08-31",
+    "amount_usd": 0.1422,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0433",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-08-31",
+    "amount_usd": 0.2995,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0434",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-08-31",
+    "amount_usd": 0.4847,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0435",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-01",
+    "amount_usd": 1.1482,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0436",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-01",
+    "amount_usd": 1.1482,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0437",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-01",
+    "amount_usd": 1.9424,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0438",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-01",
+    "amount_usd": 0.6186,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0439",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-01",
+    "amount_usd": 0.1423,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0440",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-01",
+    "amount_usd": 0.2997,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0441",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-01",
+    "amount_usd": 0.4849,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0442",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-02",
+    "amount_usd": 1.1487,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0443",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-02",
+    "amount_usd": 1.1487,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0444",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-02",
+    "amount_usd": 1.9433,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0445",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-02",
+    "amount_usd": 0.6189,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0446",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-02",
+    "amount_usd": 0.1423,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0447",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-02",
+    "amount_usd": 0.2998,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0448",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-02",
+    "amount_usd": 0.4851,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0449",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-03",
+    "amount_usd": 1.1493,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0450",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-03",
+    "amount_usd": 1.1493,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0451",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-03",
+    "amount_usd": 1.9443,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0452",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-03",
+    "amount_usd": 0.6192,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0453",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-03",
+    "amount_usd": 0.1424,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0454",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-03",
+    "amount_usd": 0.3,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0455",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-03",
+    "amount_usd": 0.4854,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0456",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-04",
+    "amount_usd": 1.1499,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0457",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-04",
+    "amount_usd": 1.1499,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0458",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-04",
+    "amount_usd": 1.9452,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0459",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-04",
+    "amount_usd": 0.6195,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0460",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-04",
+    "amount_usd": 0.1425,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0461",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-04",
+    "amount_usd": 0.3001,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0462",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-04",
+    "amount_usd": 0.4856,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0463",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-05",
+    "amount_usd": 1.1504,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0464",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-05",
+    "amount_usd": 1.1504,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0465",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-05",
+    "amount_usd": 1.9462,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0466",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-05",
+    "amount_usd": 0.6198,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0467",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-05",
+    "amount_usd": 0.1426,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0468",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-05",
+    "amount_usd": 0.3003,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0469",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-05",
+    "amount_usd": 0.4859,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0470",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-06",
+    "amount_usd": 1.151,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0471",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-06",
+    "amount_usd": 1.151,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0472",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-06",
+    "amount_usd": 1.9471,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0473",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-06",
+    "amount_usd": 0.6201,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0474",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-06",
+    "amount_usd": 0.1426,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0475",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-06",
+    "amount_usd": 0.3004,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0476",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-06",
+    "amount_usd": 0.4861,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0477",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-07",
+    "amount_usd": 1.1515,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0478",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-07",
+    "amount_usd": 1.1515,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0479",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-07",
+    "amount_usd": 1.9481,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0480",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-07",
+    "amount_usd": 0.6204,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0481",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-07",
+    "amount_usd": 0.1427,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0482",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-07",
+    "amount_usd": 0.3005,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0483",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-07",
+    "amount_usd": 0.4863,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0484",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-08",
+    "amount_usd": 1.1521,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0485",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-08",
+    "amount_usd": 1.1521,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0486",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-08",
+    "amount_usd": 1.949,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0487",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-08",
+    "amount_usd": 0.6207,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0488",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-08",
+    "amount_usd": 0.1428,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0489",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-08",
+    "amount_usd": 0.3007,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0490",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-08",
+    "amount_usd": 0.4866,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0491",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-09",
+    "amount_usd": 1.1526,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0492",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-09",
+    "amount_usd": 1.1526,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0493",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-09",
+    "amount_usd": 1.9499,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0494",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-09",
+    "amount_usd": 0.621,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0495",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-09",
+    "amount_usd": 0.1428,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0496",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-09",
+    "amount_usd": 0.3008,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0497",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-09",
+    "amount_usd": 0.4868,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0498",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-10",
+    "amount_usd": 1.1532,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0499",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-10",
+    "amount_usd": 1.1532,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0500",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-10",
+    "amount_usd": 1.9509,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0501",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-10",
+    "amount_usd": 0.6213,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0502",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-10",
+    "amount_usd": 0.1429,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0503",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-10",
+    "amount_usd": 0.301,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0504",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-10",
+    "amount_usd": 0.487,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0505",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-11",
+    "amount_usd": 1.1538,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0506",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-11",
+    "amount_usd": 1.1538,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0507",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-11",
+    "amount_usd": 1.9518,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0508",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-11",
+    "amount_usd": 0.6216,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0509",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-11",
+    "amount_usd": 0.143,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0510",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-11",
+    "amount_usd": 0.3011,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0511",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-11",
+    "amount_usd": 0.4873,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0512",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-12",
+    "amount_usd": 1.1543,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0513",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-12",
+    "amount_usd": 1.1543,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0514",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-12",
+    "amount_usd": 1.9528,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0515",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-12",
+    "amount_usd": 0.6219,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0516",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-12",
+    "amount_usd": 0.143,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0517",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-12",
+    "amount_usd": 0.3013,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0518",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-12",
+    "amount_usd": 0.4875,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0519",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-13",
+    "amount_usd": 1.1549,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0520",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-13",
+    "amount_usd": 1.1549,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0521",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-13",
+    "amount_usd": 1.9537,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0522",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-13",
+    "amount_usd": 0.6222,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0523",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-13",
+    "amount_usd": 0.1431,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0524",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-13",
+    "amount_usd": 0.3014,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0525",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-13",
+    "amount_usd": 0.4877,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0526",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-14",
+    "amount_usd": 1.1554,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0527",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-14",
+    "amount_usd": 1.1554,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0528",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-14",
+    "amount_usd": 1.9547,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0529",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-14",
+    "amount_usd": 0.6225,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0530",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-14",
+    "amount_usd": 0.1432,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0531",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-14",
+    "amount_usd": 0.3016,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0532",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-14",
+    "amount_usd": 0.488,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0533",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-15",
+    "amount_usd": 1.156,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0534",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-15",
+    "amount_usd": 1.156,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0535",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-15",
+    "amount_usd": 1.9556,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0536",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-15",
+    "amount_usd": 0.6228,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0537",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-15",
+    "amount_usd": 0.1432,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0538",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-15",
+    "amount_usd": 0.3017,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0539",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-15",
+    "amount_usd": 0.4882,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0540",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-16",
+    "amount_usd": 1.1565,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0541",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-16",
+    "amount_usd": 1.1565,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0542",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-16",
+    "amount_usd": 1.9565,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0543",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-16",
+    "amount_usd": 0.6231,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0544",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-16",
+    "amount_usd": 0.1433,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0545",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-16",
+    "amount_usd": 0.3019,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0546",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-16",
+    "amount_usd": 0.4884,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0547",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-17",
+    "amount_usd": 1.1571,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0548",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-17",
+    "amount_usd": 1.1571,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0549",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-17",
+    "amount_usd": 1.9575,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0550",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-17",
+    "amount_usd": 0.6234,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0551",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-17",
+    "amount_usd": 0.1434,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0552",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-17",
+    "amount_usd": 0.302,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0553",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-17",
+    "amount_usd": 0.4887,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0554",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-18",
+    "amount_usd": 1.1577,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0555",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-18",
+    "amount_usd": 1.1577,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0556",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-18",
+    "amount_usd": 1.9584,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0557",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-18",
+    "amount_usd": 0.6237,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0558",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-18",
+    "amount_usd": 0.1435,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0559",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-18",
+    "amount_usd": 0.3021,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0560",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-18",
+    "amount_usd": 0.4889,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0561",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-19",
+    "amount_usd": 1.1582,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0562",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-19",
+    "amount_usd": 1.1582,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0563",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-19",
+    "amount_usd": 1.9594,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0564",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-19",
+    "amount_usd": 0.624,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0565",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-19",
+    "amount_usd": 0.1435,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0566",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-19",
+    "amount_usd": 0.3023,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0567",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-19",
+    "amount_usd": 0.4891,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0568",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-20",
+    "amount_usd": 1.1588,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0569",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-20",
+    "amount_usd": 1.1588,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0570",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-20",
+    "amount_usd": 1.9603,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0571",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-20",
+    "amount_usd": 0.6243,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0572",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-20",
+    "amount_usd": 0.1436,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0573",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-20",
+    "amount_usd": 0.3024,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0574",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-20",
+    "amount_usd": 0.4894,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0575",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-21",
+    "amount_usd": 1.1593,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0576",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-21",
+    "amount_usd": 1.1593,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0577",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-21",
+    "amount_usd": 1.9612,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0578",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-21",
+    "amount_usd": 0.6246,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0579",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-21",
+    "amount_usd": 0.1437,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0580",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-21",
+    "amount_usd": 0.3026,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0581",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-21",
+    "amount_usd": 0.4896,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0582",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-22",
+    "amount_usd": 1.1599,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0583",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-22",
+    "amount_usd": 1.1599,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0584",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-22",
+    "amount_usd": 1.9622,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0585",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-22",
+    "amount_usd": 0.6249,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0586",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-22",
+    "amount_usd": 0.1437,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0587",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-22",
+    "amount_usd": 0.3027,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0588",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-22",
+    "amount_usd": 0.4899,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0589",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-23",
+    "amount_usd": 1.1604,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0590",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-23",
+    "amount_usd": 1.1604,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0591",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-23",
+    "amount_usd": 1.9631,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0592",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-23",
+    "amount_usd": 0.6252,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0593",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-23",
+    "amount_usd": 0.1438,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0594",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-23",
+    "amount_usd": 0.3029,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0595",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-23",
+    "amount_usd": 0.4901,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0596",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-24",
+    "amount_usd": 1.161,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0597",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-24",
+    "amount_usd": 1.161,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0598",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-24",
+    "amount_usd": 1.9641,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0599",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-24",
+    "amount_usd": 0.6255,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0600",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-24",
+    "amount_usd": 0.1439,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0601",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-24",
+    "amount_usd": 0.303,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0602",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-24",
+    "amount_usd": 0.4903,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0603",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-25",
+    "amount_usd": 1.1616,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0604",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-25",
+    "amount_usd": 1.1616,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0605",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-25",
+    "amount_usd": 1.965,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0606",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-25",
+    "amount_usd": 0.6258,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0607",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-25",
+    "amount_usd": 0.1439,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0608",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-25",
+    "amount_usd": 0.3032,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0609",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-25",
+    "amount_usd": 0.4906,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0610",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-26",
+    "amount_usd": 1.1621,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0611",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-26",
+    "amount_usd": 1.1621,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0612",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-26",
+    "amount_usd": 1.966,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0613",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-26",
+    "amount_usd": 0.6261,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0614",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-26",
+    "amount_usd": 0.144,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0615",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-26",
+    "amount_usd": 0.3033,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0616",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-26",
+    "amount_usd": 0.4908,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0617",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-27",
+    "amount_usd": 1.1627,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0618",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-27",
+    "amount_usd": 1.1627,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0619",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-27",
+    "amount_usd": 1.9669,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0620",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-27",
+    "amount_usd": 0.6264,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0621",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-27",
+    "amount_usd": 0.1441,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0622",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-27",
+    "amount_usd": 0.3035,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0623",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-27",
+    "amount_usd": 0.491,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0624",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_prod",
+    "service": "ec2",
+    "date": "2024-09-28",
+    "amount_usd": 1.1632,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0625",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_ec2_web_staging",
+    "service": "ec2",
+    "date": "2024-09-28",
+    "amount_usd": 1.1632,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0626",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_main",
+    "service": "rds",
+    "date": "2024-09-28",
+    "amount_usd": 1.9678,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0627",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_assets",
+    "service": "s3",
+    "date": "2024-09-28",
+    "amount_usd": 0.6267,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0628",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_s3_logs",
+    "service": "s3",
+    "date": "2024-09-28",
+    "amount_usd": 0.1441,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0629",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_lambda_processor",
+    "service": "lambda",
+    "date": "2024-09-28",
+    "amount_usd": 0.3036,
+    "is_synthetic": true
+  },
+  {
+    "billing_id": "bill_0630",
+    "account_id": "acc_demo_001",
+    "resource_id": "res_rds_analytics",
+    "service": "rds",
+    "date": "2024-09-28",
+    "amount_usd": 0.4913,
+    "is_synthetic": true
+  }
+]

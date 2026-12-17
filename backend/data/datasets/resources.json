@@ -1,0 +1,79 @@
+[
+  {
+    "resource_id": "res_ec2_web_prod",
+    "account_id": "acc_demo_001",
+    "name": "web-server-prod",
+    "service": "ec2",
+    "type": "t3.medium",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 33.41,
+    "notes": "Primary production web server. Normal utilization.",
+    "is_synthetic": true
+  },
+  {
+    "resource_id": "res_ec2_web_staging",
+    "account_id": "acc_demo_001",
+    "name": "web-server-staging",
+    "service": "ec2",
+    "type": "t3.medium",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 33.41,
+    "notes": "Staging server left running. Consistently underutilized — candidate for downsizing or shutdown.",
+    "is_synthetic": true
+  },
+  {
+    "resource_id": "res_rds_main",
+    "account_id": "acc_demo_001",
+    "name": "mysql-main",
+    "service": "rds",
+    "type": "db.t3.medium",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 56.52,
+    "notes": "Primary MySQL 8.0 database. Normal utilization.",
+    "is_synthetic": true
+  },
+  {
+    "resource_id": "res_s3_assets",
+    "account_id": "acc_demo_001",
+    "name": "app-assets-bucket",
+    "service": "s3",
+    "type": "S3 Standard",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 18.00,
+    "notes": "Static assets — images, CSS, JS. Frequently accessed.",
+    "is_synthetic": true
+  },
+  {
+    "resource_id": "res_s3_logs",
+    "account_id": "acc_demo_001",
+    "name": "app-logs-bucket",
+    "service": "s3",
+    "type": "S3 Standard-IA",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 4.14,
+    "notes": "Application logs archive. Infrequent access — Standard-IA is appropriate.",
+    "is_synthetic": true
+  },
+  {
+    "resource_id": "res_lambda_processor",
+    "account_id": "acc_demo_001",
+    "name": "order-processor",
+    "service": "lambda",
+    "type": "512MB",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 8.72,
+    "notes": "Event-driven order processing function. Moderate invocation volume.",
+    "is_synthetic": true
+  },
+  {
+    "resource_id": "res_rds_analytics",
+    "account_id": "acc_demo_001",
+    "name": "mysql-analytics",
+    "service": "rds",
+    "type": "db.t3.micro",
+    "region": "ap-south-1",
+    "monthly_cost_usd": 14.11,
+    "notes": "Analytics read-replica. Low traffic outside business hours.",
+    "is_synthetic": true
+  }
+]

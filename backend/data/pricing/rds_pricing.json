@@ -1,0 +1,40 @@
+{
+  "catalog_id": "rds_pricing",
+  "version": "1.0.0",
+  "effective_date": "2025-01-01",
+  "region": "ap-south-1",
+  "currency": "USD",
+  "disclaimer": "These are illustrative demo values for portfolio use only. Not official AWS prices. Verify current pricing at https://aws.amazon.com/rds/pricing/",
+  "pricing_unit": "per hour (on-demand, Single-AZ)",
+  "engine": "MySQL 8.0",
+  "notes": [
+    "Prices are on-demand Single-AZ rates for MySQL 8.0.",
+    "Multi-AZ deployment roughly doubles the instance cost.",
+    "Storage is billed separately at the gp2 rate below.",
+    "I/O, backup storage beyond the provisioned DB storage, and data transfer are not included."
+  ],
+  "storage_gp2_per_gb_month": 0.138,
+  "configurations": [
+    {
+      "instance_class": "db.t3.micro",
+      "vcpu": 2,
+      "memory_gb": 1,
+      "use_case": "Development, testing, low-traffic apps",
+      "hourly_rate_usd": 0.0196
+    },
+    {
+      "instance_class": "db.t3.medium",
+      "vcpu": 2,
+      "memory_gb": 4,
+      "use_case": "Small to medium production databases",
+      "hourly_rate_usd": 0.0785
+    },
+    {
+      "instance_class": "db.m5.large",
+      "vcpu": 2,
+      "memory_gb": 8,
+      "use_case": "Medium production workloads requiring consistent performance",
+      "hourly_rate_usd": 0.195
+    }
+  ]
+}

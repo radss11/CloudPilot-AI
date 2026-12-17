@@ -1,0 +1,67 @@
+{
+  "catalog_id": "s3_pricing",
+  "version": "1.0.0",
+  "effective_date": "2025-01-01",
+  "region": "ap-south-1",
+  "currency": "USD",
+  "disclaimer": "These are illustrative demo values for portfolio use only. Not official AWS prices. Verify current pricing at https://aws.amazon.com/s3/pricing/",
+  "pricing_unit": "per GB per month (storage cost)",
+  "notes": [
+    "Costs shown are storage charges per GB-month only.",
+    "Request charges (PUT, GET, LIST), data retrieval fees, and data transfer costs are not included in these estimates.",
+    "Retrieval fees for Glacier tiers are significant and should be factored in for archive use cases.",
+    "Intelligent-Tiering has a monitoring and automation charge per 1,000 objects (not modelled here).",
+    "Minimum storage durations apply: Standard-IA (30 days), Glacier Instant (90 days), Glacier Flexible (90 days), Glacier Deep Archive (180 days)."
+  ],
+  "storage_classes": [
+    {
+      "storage_class": "S3 Standard",
+      "class_id": "standard",
+      "description": "Frequently accessed data. No retrieval fee. No minimum storage duration.",
+      "storage_per_gb_month_usd": 0.025,
+      "retrieval_per_gb_usd": 0.0,
+      "min_storage_duration_days": null
+    },
+    {
+      "storage_class": "S3 Intelligent-Tiering",
+      "class_id": "intelligent_tiering",
+      "description": "Automatically moves objects between access tiers based on usage patterns. Best for unpredictable access.",
+      "storage_per_gb_month_usd": 0.025,
+      "retrieval_per_gb_usd": 0.0,
+      "min_storage_duration_days": null,
+      "notes": "Monitoring fee of $0.0025 per 1,000 objects per month applies (not included in storage rate above)."
+    },
+    {
+      "storage_class": "S3 Standard-IA",
+      "class_id": "standard_ia",
+      "description": "Infrequently accessed data that still requires millisecond retrieval. Lower storage cost than Standard but has a retrieval fee.",
+      "storage_per_gb_month_usd": 0.0138,
+      "retrieval_per_gb_usd": 0.01,
+      "min_storage_duration_days": 30
+    },
+    {
+      "storage_class": "S3 Glacier Instant Retrieval",
+      "class_id": "glacier_instant",
+      "description": "Archive storage with millisecond retrieval. For data accessed roughly once per quarter.",
+      "storage_per_gb_month_usd": 0.005,
+      "retrieval_per_gb_usd": 0.03,
+      "min_storage_duration_days": 90
+    },
+    {
+      "storage_class": "S3 Glacier Flexible Retrieval",
+      "class_id": "glacier_flexible",
+      "description": "Low-cost archive. Retrieval takes minutes to hours (Expedited 1–5 min, Standard 3–5 hr, Bulk 5–12 hr).",
+      "storage_per_gb_month_usd": 0.0045,
+      "retrieval_per_gb_usd": 0.0147,
+      "min_storage_duration_days": 90
+    },
+    {
+      "storage_class": "S3 Glacier Deep Archive",
+      "class_id": "glacier_deep_archive",
+      "description": "Lowest cost archive. Retrieval takes 12–48 hours. For data accessed rarely (once or twice per year).",
+      "storage_per_gb_month_usd": 0.002,
+      "retrieval_per_gb_usd": 0.0245,
+      "min_storage_duration_days": 180
+    }
+  ]
+}
