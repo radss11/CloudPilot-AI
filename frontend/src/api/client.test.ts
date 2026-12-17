@@ -1,7 +1,7 @@
 /** Tests for the API client: envelope unwrapping and error handling. */
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { ApiError, apiGet } from './client';
+import { ApiError, apiGet, apiPost } from './client';
 
 type FetchMock = ReturnType<typeof vi.fn>;
 
@@ -67,6 +67,50 @@ describe('apiGet', () => {
     fetchMock.mockRejectedValueOnce(new TypeError('fetch failed'));
     await expect(apiGet('/dashboard/summary')).rejects.toThrow(
       'Could not reach the CloudPilot API. Is the backend running?',
+    );
+  });
+
+  it('POSTs a JSON body and returns the unwrapped payload', async () => {
+    fetchMock.mockResolvedValueOnce(
+      okResponse({
+        success: true,
+        data: { monthly_recurring_usd: 82.49 },
+        metadata: { data_source: 'synthetic', request_id: 'r2', timestamp: 't' },
+      }),
+    );
+    await expect(
+      apiPost<{ monthly_recurring_usd: number }>('/estimator/estimate', {
+        kind: 'ec2',
+        instance_type: 't3.medium',
+      }),
+    ).resolves.toEqual({ monthly_recurring_usd: 82.49 });
+    const [calledUrl, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+    expect(calledUrl).toContain('/estimator/estimate');
+    expect(init.method).toBe('POST');
+    const headers = init.headers as Record<string, string>;
+    expect(headers['Content-Type']).toContain('application/json');
+    expect(String(init.body)).toContain('t3.medium');
+  });
+
+  it('throws ApiError with the backend message for a failed POST', async () => {
+    fetchMock.mockResolvedValue(
+      errorResponse(
+        {
+          success: false,
+          error: {
+            code: 'UNSUPPORTED_CONFIGURATION',
+            message: "Unsupported EC2 instance type 'c6g.2xlarge'.",
+          },
+          metadata: {},
+        },
+        422,
+      ),
+    );
+    await expect(apiPost('/estimator/estimate', { kind: 'ec2' })).rejects.toBeInstanceOf(
+      ApiError,
+    );
+    await expect(apiPost('/estimator/estimate', { kind: 'ec2' })).rejects.toThrow(
+      "Unsupported EC2 instance type 'c6g.2xlarge'.",
     );
   });
 });

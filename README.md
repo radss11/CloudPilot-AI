@@ -58,7 +58,7 @@ Health check: http://localhost:8000/api/v1/health
 |---|---|---|
 | Phase 1 | Foundation (backend scaffold + data files + frontend scaffold) | ✅ Complete |
 | Phase 2 | Cloud Cost Optimizer (backend + dashboard UI) | ✅ Complete |
-| Phase 3 | Infrastructure Cost Estimator | ⬜ Next (T3.1) |
+| Phase 3 | Infrastructure Cost Estimator | ✅ Complete |
 | Phase 4 | ML (anomaly detection + forecasting) | ⬜ Deferred |
 | Phase 5 | Polish, testing, Docker | ⬜ Not started |
 

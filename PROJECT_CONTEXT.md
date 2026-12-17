@@ -31,10 +31,10 @@ basic data analysis — built to be understandable and explainable in a technica
 
 ## Development Stage
 
-**Current phase:** Phase 3 — Infrastructure Cost Estimator (T3.1 next).
+**Current phase:** Phase 3 — Infrastructure Cost Estimator COMPLETE (Phase 4 deferred; Phase 5 next).
 **Completed:** backend scaffold, pricing catalogs, synthetic dataset + loader, frontend
-scaffold, and the full Cloud Cost Optimizer (backend service, five API endpoints, and the
-Overview/Optimization dashboard pages).
+scaffold, the full Cloud Cost Optimizer (backend + dashboard UI), and the full
+Infrastructure Cost Estimator (backend + interactive estimator/comparison UI).
 **Data:** Synthetic only. No real AWS account required.
 
 ---

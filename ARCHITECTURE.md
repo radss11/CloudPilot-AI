@@ -61,15 +61,16 @@ cloudsense_ai/
     │   │   ├── router.py            # registers all v1 route modules
     │   │   ├── health.py            # GET /api/v1/health
     │   │   ├── dashboard.py         # GET /api/v1/dashboard/* (T2.1)
-    │   │   └── optimizer.py          # GET /api/v1/optimizer/* (T2.1)
+    │   │   ├── optimizer.py          # GET /api/v1/optimizer/* (T2.1)
+    │   │   └── estimator.py         # POST /api/v1/estimator/* + GET architectures (T3.1)
     │   ├── schemas/
     │   │   ├── common.py            # ApiResponse envelope, error helpers
     │   │   ├── dashboard.py         # dashboard payload models (T2.1)
     │   │   ├── optimizer.py         # optimizer payload models (T2.1)
-    │   │   └── estimator.py         # (Phase 3)
+    │   │   └── estimator.py         # estimator request/response models (T3.1)
     │   ├── services/
     │   │   ├── cost_service.py      # aggregation, findings, recommendations (T2.1)
-    │   │   └── estimator_service.py # cost estimation logic (Phase 3)
+    │   │   └── estimator_service.py # estimator calculations, comparison, options (T3.1)
     │   └── config/
     │       ├── settings.py          # pydantic-settings from env vars
     │       └── thresholds.py        # analysis constants
@@ -92,10 +93,12 @@ cloudsense_ai/
         ├── test_pricing_catalog.py  # (T1.2)
         ├── test_dataset.py          # (T1.3)
         ├── test_cost_analysis.py    # service-level optimizer tests (T2.1)
+        ├── test_estimator.py       # service-level estimator tests (T3.1)
         └── test_api/
             ├── test_health_route.py
             ├── test_dashboard.py    # (T2.1)
-            └── test_optimizer.py    # (T2.1)
+            ├── test_optimizer.py    # (T2.1)
+            └── test_estimator.py   # (T3.1)
 └── frontend/                          # single frontend app (T1.4)
     ├── package.json, tsconfig.json, tsconfig.node.json
     ├── vite.config.ts, vitest.config.ts
@@ -104,15 +107,16 @@ cloudsense_ai/
     └── src/
         ├── main.tsx, App.tsx, index.css, vite-env.d.ts
         ├── constants/routes.ts
-        ├── api/                     # client.ts (fetch envelope unwrap) + dashboard.ts + optimizer.ts (+ client test)
-        ├── types/api.ts             # payload interfaces; Finding as discriminated union
+        ├── api/                     # client.ts (fetch envelope unwrap) + dashboard.ts + optimizer.ts + estimator.ts (+ client test)
+        ├── types/api.ts             # payload interfaces; Finding & EstimateRequest as discriminated unions
         ├── hooks/useApi.ts          # one generic {data, loading, error, retry} hook
         ├── utils/format.ts         # currency/percent/chart-date formatting
         ├── components/layout/       # AppShell, Sidebar, Header
         ├── components/common/       # MetricCard (+ test), LoadingSpinner, ErrorState, EmptyState, SyntheticDataBadge (+ test)
         ├── components/charts/       # SpendingTrendChart, ServiceBreakdownChart (+ chart smoke tests)
         ├── components/optimizer/    # FindingCard, RecommendationCard (+ test)
-        ├── pages/                   # OverviewPage (+ test), OptimizationPage (+ test), EstimatorPage (Phase 3 placeholder)
+        ├── components/estimator/    # config, ServiceSelector, ConfigForm, ComparisonForm, EstimateResults, CostBreakdown, ComparisonResults, PricingDisclaimer
+        ├── pages/                   # OverviewPage (+ test), OptimizationPage (+ test), EstimatorPage (+ test)
         ├── test/setup.ts            # jest-dom + ResizeObserver mock for Recharts under jsdom
         └── App.test.tsx
 ```
@@ -188,7 +192,7 @@ All responses use a standard shape (defined in `app/schemas/common.py`):
 
 ---
 
-## Frontend (T1.4 scaffold, extended in T2.2)
+## Frontend (T1.4 scaffold, extended in T2.2 and T3.2)
 
 Single frontend application in `frontend/` — later phases extend it rather than adding
 a second app. React + Vite + TypeScript (strict) + Tailwind CSS, React Router v6,
@@ -200,20 +204,21 @@ frontend/src/
 ├── App.tsx                        # route table only (tests wrap it in MemoryRouter)
 ├── index.css                      # Tailwind directives
 ├── constants/routes.ts            # ROUTES.overview / optimization / estimator
-├── api/                           # client.ts (fetch + envelope unwrap) + dashboard.ts + optimizer.ts
-├── types/api.ts                   # payload interfaces; Finding as discriminated union
+├── api/                           # client.ts (fetch + envelope unwrap) + dashboard.ts + optimizer.ts + estimator.ts
+├── types/api.ts                   # payload interfaces; Finding & EstimateRequest as discriminated unions
 ├── hooks/useApi.ts                # one generic {data, loading, error, retry} data hook
 ├── utils/format.ts                # formatUsd / formatSignedPercent / chart date labels
 ├── components/layout/             # AppShell, Sidebar, Header
 ├── components/common/             # MetricCard, LoadingSpinner, ErrorState, EmptyState, SyntheticDataBadge
 ├── components/charts/             # SpendingTrendChart (daily totals), ServiceBreakdownChart (bars)
 ├── components/optimizer/          # FindingCard, RecommendationCard
-├── pages/                         # OverviewPage, OptimizationPage, EstimatorPage (Phase 3 placeholder)
+├── components/estimator/          # config, ServiceSelector, ConfigForm, ComparisonForm, EstimateResults, CostBreakdown, ComparisonResults, PricingDisclaimer
+├── pages/                         # OverviewPage, OptimizationPage, EstimatorPage
 └── test/setup.ts                  # jest-dom + ResizeObserver mock for Recharts under jsdom
 ```
 
 Three routes: `/` (Overview), `/optimization` (Optimization), `/estimator`
-(Infrastructure Cost Estimator placeholder until Phase 3). Overview renders summary
+(Infrastructure Cost Estimator). Overview renders summary
 metric cards — latest-month total spend, month-over-month change over the equivalent
 day window, monthly savings, one-time excess spend — plus the daily spending trend and
 service breakdown charts, and links to the Optimization page. Optimization renders

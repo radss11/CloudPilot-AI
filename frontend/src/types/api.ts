@@ -143,6 +143,158 @@ export interface Recommendation {
   calculation_basis: string;
 }
 
+// ── Estimator payloads (T3.1 backend, consumed in T3.2) ───────────────────────
+
+export type EstimatorKind = 'ec2' | 'lambda' | 's3' | 'rds';
+
+export interface EstimatorInputBase {
+  name?: string;
+  extra_monthly_usd: number;
+  extra_one_time_usd: number;
+}
+
+export interface Ec2EstimateInput extends EstimatorInputBase {
+  kind: 'ec2';
+  instance_type: string;
+  monthly_running_hours: number;
+  instance_count: number;
+  storage_gb: number;
+  data_transfer_out_gb: number;
+}
+
+export interface LambdaEstimateInput extends EstimatorInputBase {
+  kind: 'lambda';
+  monthly_invocations: number;
+  memory_mb: number;
+  average_duration_ms: number;
+}
+
+export interface S3EstimateInput extends EstimatorInputBase {
+  kind: 's3';
+  storage_class: string;
+  storage_gb: number;
+}
+
+export interface RdsEstimateInput extends EstimatorInputBase {
+  kind: 'rds';
+  instance_class: string;
+  monthly_running_hours: number;
+  instance_count: number;
+  storage_gb: number;
+}
+
+export type EstimateRequest =
+  | Ec2EstimateInput
+  | LambdaEstimateInput
+  | S3EstimateInput
+  | RdsEstimateInput;
+
+export interface CostBreakdownItem {
+  item: string;
+  monthly_usd: number;
+  annual_usd: number;
+  detail: string;
+}
+
+export interface EstimateResponse {
+  kind: EstimatorKind;
+  name: string;
+  label: string;
+  monthly_recurring_usd: number;
+  annual_recurring_usd: number;
+  one_time_usd: number;
+  first_year_total_usd: number;
+  cost_breakdown: CostBreakdownItem[];
+  assumptions: string[];
+  currency: string;
+  region: string;
+  pricing_sources: string[];
+  disclaimer: string;
+}
+
+export interface Ec2ArchitectureOption {
+  instance_types: string[];
+  storage_per_gb_month_usd: number;
+  data_transfer_out_per_gb_usd: number;
+  input_fields: string[];
+}
+
+export interface LambdaMemoryOption {
+  memory_mb: number;
+  memory_gb: number;
+}
+
+export interface LambdaArchitectureOption {
+  memory_options: LambdaMemoryOption[];
+  compute_per_gb_second_usd: number;
+  requests_per_million_usd: number;
+  input_fields: string[];
+}
+
+export interface S3StorageClassOption {
+  class_id: string;
+  storage_class: string;
+  storage_per_gb_month_usd: number;
+}
+
+export interface S3ArchitectureOption {
+  storage_classes: S3StorageClassOption[];
+  input_fields: string[];
+}
+
+export interface RdsArchitectureOption {
+  instance_classes: string[];
+  storage_per_gb_month_usd: number;
+  input_fields: string[];
+}
+
+export interface ArchitectureOptions {
+  currency: string;
+  region: string;
+  options: {
+    ec2: Ec2ArchitectureOption;
+    lambda: LambdaArchitectureOption;
+    s3: S3ArchitectureOption;
+    rds: RdsArchitectureOption;
+  };
+  pricing_sources: string[];
+  disclaimer: string;
+}
+
+export interface ComparisonAlternativeSummary {
+  name: string;
+  kind: EstimatorKind;
+  monthly_recurring_usd: number;
+  annual_recurring_usd: number;
+  one_time_usd: number;
+  first_year_total_usd: number;
+}
+
+export interface ComparisonResponse {
+  baseline_name: string;
+  target_name: string;
+  alternatives: ComparisonAlternativeSummary[];
+  monthly_difference_usd: number;
+  percent_difference: number | null;
+  lower_cost_alternative: string;
+  monthly_savings_usd: number;
+  annual_savings_usd: number;
+  migration_one_time_usd: number;
+  target_first_year_with_migration_usd: number;
+  break_even_months: number | null;
+  break_even_status: 'achieves_savings' | 'no_recurring_savings';
+  break_even_note: string;
+  currency: string;
+  region: string;
+  pricing_sources: string[];
+  disclaimer: string;
+}
+
+export interface CompareRequest {
+  alternatives: EstimateRequest[];
+  migration_one_time_usd: number;
+}
+
 export interface RecommendationsResponse {
   recommendation_count: number;
   total_monthly_savings_usd: number;

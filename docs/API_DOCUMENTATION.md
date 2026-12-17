@@ -249,33 +249,155 @@ recommendations. Totals are again reported per savings category.
 
 ---
 
-## Estimator (Phase 3)
+## Estimator (implemented in T3.1)
 
-### POST /estimator/compare
+All amounts are USD for region `ap-south-1`, computed from the illustrative pricing
+catalogs. Every response carries `currency`, `region`, catalog-versioned
+`pricing_sources`, and the disclaimer that prices are illustrative demo values, not
+official AWS prices. Calculations use decimal arithmetic internally and round to cents
+only for presentation.
 
-Accept workload parameters, return cost comparison between Lambda and EC2.
+### POST /estimator/estimate
 
-**Request body** (simplified):
+Body is one of four `kind`-discriminated inputs. Shared optional fields on every kind:
+`name` (label), `extra_monthly_usd` (additional recurring cost), `extra_one_time_usd`
+(additional one-time cost) — both ≥ 0 and reported separately from the primary estimate.
+
+- `{"kind": "ec2", "instance_type", "monthly_running_hours" (0 < h ≤ 744),
+  "instance_count" (1–100, default 1), "storage_gb" (total provisioned gp3, ≥ 0),
+  "data_transfer_out_gb" (default 0)}`
+- `{"kind": "lambda", "monthly_invocations" (> 0), "memory_mb" (catalog value),
+  "average_duration_ms" (0 < ms ≤ 900000)}`
+- `{"kind": "s3", "storage_class" (catalog class id), "storage_gb" (≥ 0)}`
+- `{"kind": "rds", "instance_class" (catalog value), "monthly_running_hours" (≤ 744),
+  "instance_count" (default 1), "storage_gb" (total gp2, ≥ 0)}`
+
+**Response `data`:**
 ```json
 {
-  "scenario_name": "API Migration",
-  "monthly_requests": 10000000,
-  "avg_duration_ms": 200,
-  "memory_mb": 512,
-  "ec2_instance_type": "t3.medium",
-  "ec2_instance_count": 2,
-  "ec2_hours_per_day": 24,
-  "storage_gb": 100,
-  "migration_cost_usd": 5000
+  "kind": "ec2",
+  "name": "EC2 t3.medium × 2",
+  "label": "EC2 t3.medium × 2",
+  "monthly_recurring_usd": 82.49,
+  "annual_recurring_usd": 989.87,
+  "one_time_usd": 0.0,
+  "first_year_total_usd": 989.87,
+  "cost_breakdown": [
+    {"item": "Compute", "monthly_usd": 67.74, "annual_usd": 812.88,
+     "detail": "0.0464 USD/hour × 2 instance(s) × 730.0 running hours/month"},
+    {"item": "Storage (EBS gp3)", "monthly_usd": 9.28, "annual_usd": 111.36,
+     "detail": "100.0 GB total provisioned × 0.0928 USD/GB-month"},
+    {"item": "Data transfer out", "monthly_usd": 5.47, "annual_usd": 65.64,
+     "detail": "50.0 GB × 0.1093 USD/GB"}
+  ],
+  "assumptions": ["On-demand pricing; illustrative demo values for ap-south-1."],
+  "currency": "USD",
+  "region": "ap-south-1",
+  "pricing_sources": ["ec2_pricing v1.0.0 — illustrative demo values"],
+  "disclaimer": "Prices are illustrative demo values for portfolio use only; not official AWS prices."
 }
 ```
 
-**Response `data`** includes per-option breakdown, cost difference, break-even, disclaimer,
-catalog version, and all assumptions used.
+Formulas: EC2 compute = hours × instance_count × hourly rate; storage and transfer use
+the catalog per-GB rates. Lambda converts milliseconds to seconds once, then
+`gb_seconds = invocations × duration_s × memory_gb`, compute = gb_seconds × the
+per-GB-second rate, requests = invocations ÷ 1,000,000 × the per-million rate; the free
+tier is not applied. S3 returns storage cost only — request, retrieval, monitoring, and
+minimum-duration charges are documented as excluded. RDS covers Single-AZ compute plus
+gp2 storage; Multi-AZ, I/O, and backup charges are documented as excluded.
+
+### POST /estimator/compare
+
+Compares exactly two alternatives (list length must be 2). The first entry is the
+baseline, the second the target; alternatives may mix kinds. Adds a top-level
+`migration_one_time_usd` (≥ 0).
+
+**Request body shape:** `{"alternatives": [<estimate input>, <estimate input>],
+"migration_one_time_usd": 500.0}` — each alternative accepts the same fields as
+`/estimate`, including `name` and the supporting-cost fields.
+
+**Response `data`:**
+```json
+{
+  "baseline_name": "EC2 baseline",
+  "target_name": "Lambda target",
+  "alternatives": [
+    {"name": "EC2 baseline", "kind": "ec2", "monthly_recurring_usd": 33.87,
+     "annual_recurring_usd": 406.46, "one_time_usd": 0.0, "first_year_total_usd": 406.46},
+    {"name": "Lambda target", "kind": "lambda", "monthly_recurring_usd": 1.87,
+     "annual_recurring_usd": 22.4, "one_time_usd": 0.0, "first_year_total_usd": 22.4}
+  ],
+  "monthly_difference_usd": -32.01,
+  "percent_difference": -94.49,
+  "lower_cost_alternative": "Lambda target",
+  "monthly_savings_usd": 32.01,
+  "annual_savings_usd": 384.06,
+  "migration_one_time_usd": 500.0,
+  "target_first_year_with_migration_usd": 522.4,
+  "break_even_months": 15.62,
+  "break_even_status": "achieves_savings",
+  "break_even_note": "Break-even = migration cost (500.0 USD) ÷ monthly savings (32.01 USD).",
+  "currency": "USD",
+  "region": "ap-south-1",
+  "pricing_sources": ["ec2_pricing v1.0.0 — illustrative demo values",
+                       "lambda_pricing v1.0.0 — illustrative demo values"],
+  "disclaimer": "Prices are illustrative demo values for portfolio use only; not official AWS prices."
+}
+```
+
+Semantics: `monthly_difference_usd` = target − baseline (negative when the target is
+cheaper); `monthly_savings_usd` = baseline − target, so a more expensive target yields a
+negative savings figure. `percent_difference` is relative to the baseline monthly cost.
+Break-even is returned only when the target reduces the recurring monthly cost and a
+migration cost was supplied; identical alternatives or a costlier target return
+`break_even_months: null` with `break_even_status: "no_recurring_savings"` and an
+explanatory `break_even_note`. The one-time migration cost never merges into recurring
+savings.
 
 ### GET /estimator/architectures
 
-Lists supported architecture options with their required parameters.
+Catalog-backed option lists for building the estimator form.
+
+**Response `data`:**
+```json
+{
+  "currency": "USD",
+  "region": "ap-south-1",
+  "options": {
+    "ec2": {"instance_types": ["t3.micro", "t3.small", "t3.medium", "t3.large", "m5.large"],
+            "storage_per_gb_month_usd": 0.0928,
+            "data_transfer_out_per_gb_usd": 0.1093,
+            "input_fields": ["instance_type", "monthly_running_hours", "instance_count",
+                             "storage_gb", "data_transfer_out_gb",
+                             "extra_monthly_usd", "extra_one_time_usd"]},
+    "lambda": {"memory_options": [{"memory_mb": 128, "memory_gb": 0.125},
+                                   {"memory_mb": 512, "memory_gb": 0.5}],
+               "compute_per_gb_second_usd": 0.0000166667,
+               "requests_per_million_usd": 0.2,
+               "input_fields": ["monthly_invocations", "memory_mb", "average_duration_ms",
+                                "extra_monthly_usd", "extra_one_time_usd"]},
+    "s3": {"storage_classes": [{"class_id": "standard", "storage_class": "S3 Standard",
+                                 "storage_per_gb_month_usd": 0.025}],
+           "input_fields": ["storage_class", "storage_gb",
+                            "extra_monthly_usd", "extra_one_time_usd"]},
+    "rds": {"instance_classes": ["db.t3.micro", "db.t3.medium", "db.m5.large"],
+            "storage_per_gb_month_usd": 0.138,
+            "input_fields": ["instance_class", "monthly_running_hours", "instance_count",
+                             "storage_gb", "extra_monthly_usd", "extra_one_time_usd"]}
+  },
+  "pricing_sources": ["ec2_pricing v1.0.0 — illustrative demo values"],
+  "disclaimer": "Prices are illustrative demo values for portfolio use only; not official AWS prices."
+}
+```
+
+`lambda.memory_options` lists all four catalog configurations and `s3.storage_classes`
+lists all six catalog classes; both arrays are abbreviated above.
+
+**Estimator error responses:** invalid bodies (unknown `kind`, out-of-range hours,
+non-positive durations or invocations, negative quantities or migration cost, wrong
+alternative count) return 422 `VALIDATION_ERROR`; unsupported instance types, memory
+sizes, storage classes, or database classes return 422 `UNSUPPORTED_CONFIGURATION`
+with a message listing the supported values.
 
 ---
 
@@ -300,6 +422,7 @@ Returns spending forecast. Query params: `horizon_days` (default 90).
 | Code | HTTP | Meaning |
 |---|---|---|
 | `VALIDATION_ERROR` | 422 | Request validation failed |
+| `UNSUPPORTED_CONFIGURATION` | 422 | Estimator input names a configuration absent from the pricing catalogs |
 | `NOT_FOUND` | 404 | Entity not found |
 | `PRICING_UNAVAILABLE` | 503 | Pricing catalog cannot be loaded |
 | `INTERNAL_ERROR` | 500 | Unexpected server error |

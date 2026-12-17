@@ -1,10 +1,10 @@
 # TASKS.md — CloudPilot AI
 
-**Last updated:** T2.2 complete — Phase 2 finished
-**Current phase:** Phase 3 — Infrastructure Cost Estimator (T3.1 next)
+**Last updated:** T3.2 complete
+**Current phase:** Phase 3 COMPLETE (Phase 4 deferred; Phase 5 polish/testing/Docker next)
 
-**Verified backend test total:** 189 passed (25 T1.1 + 50 T1.2 + 50 T1.3 + 64 T2.1).
-**Verified frontend test total (T1.4 + T2.2):** 27 passed across 8 files.
+**Verified backend test total:** 236 passed (25 T1.1 + 50 T1.2 + 50 T1.3 + 64 T2.1 + 47 T3.1).
+**Verified frontend test total (T1.4 + T2.2 + T3.2):** 46 passed across 9 files.
 
 ---
 
@@ -32,8 +32,8 @@
 
 | ID | Task | Status |
 |---|---|---|
-| T3.1 | Estimator service + API routes | ⬜ NOT STARTED |
-| T3.2 | Extend existing frontend: Estimator page (build on T1.4 scaffold) | ⬜ NOT STARTED |
+| T3.1 | Estimator service + API routes | ✅ COMPLETE |
+| T3.2 | Extend existing frontend: Estimator page (build on T1.4 scaffold) | ✅ COMPLETE |
 
 ---
 

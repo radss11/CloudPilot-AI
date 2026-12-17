@@ -1,5 +1,91 @@
 # DEVELOPMENT_LOG.md — CloudPilot AI
 
+## 2026 — Phase 3: T3.2 — Estimator Frontend COMPLETE
+
+**Branch:** `main`
+**Status:** ✅ T3.2 COMPLETE — Phase 3 finished.
+
+**Work completed (on top of existing working-tree T3.2 files):**
+- `frontend/src/api/client.test.ts` — fixed `mockResolvedValue(errorResponse(..., 422))` argument placement (resolved TS2554).
+- `frontend/src/pages/EstimatorPage.test.tsx` — removed unused `idPrefix` parameter on `fillValidEc2Draft` (resolved TS6133); added test coverage for negative migration-cost inline validation, `monthly_invocations` upper bound, and neutral zero-savings comparison rendering (17 tests total).
+- `frontend/src/pages/EstimatorPage.tsx` — wired `migrationError` state and cleared it on edit; passed `migrationError` into `ComparisonForm` for inline feedback.
+- `frontend/src/components/estimator/config.ts` — aligned `monthly_invocations` validation with backend upper bound (`<= 10_000_000_000`).
+- `frontend/src/components/estimator/ComparisonResults.tsx` — suppressed `"Lower-cost alternative"` highlighting when recurring monthly costs are equal (`monthly_savings_usd === 0`).
+
+**Verification performed:**
+1. `npm run test` (Vitest) — **9 test files, 46 passed, 0 failed** (34.38s).
+2. `npm run build` (`tsc --noEmit && vite build`) — **passed** (0 TypeScript errors; Vite built 659 modules in 13.77s; non-blocking >500 kB chunk-size warning from Recharts).
+3. `pytest tests/ -q` (backend regression check) — **236 passed, 0 failed, 2 warnings in 4.25s**.
+
+**Documentation updated:** `TASKS.md`, `DEVELOPMENT_LOG.md`, `README.md`, `PROJECT_CONTEXT.md`, `ARCHITECTURE.md`, `docs/DEVELOPMENT_ROADMAP.md`, `docs/handoffs/LATEST_HANDOFF.md`.
+
+---
+
+
+
+## 2026 — Phase 3: T3.1 — Estimator Backend COMPLETE
+
+**Branch:** `phase/1-foundation`
+**Status:** ✅ T3.1 COMPLETE. (Branch note: the task text referenced `main`; the
+repository's actual branch is `phase/1-foundation` and was left unchanged.)
+
+**Files created (5):**
+- `backend/app/services/estimator_service.py` — plain-function estimator: EC2, Lambda,
+  S3, RDS estimates; two-alternative comparison with savings and break-even;
+  catalog-backed architecture options. Decimal arithmetic throughout; rounding to cents
+  only at presentation.
+- `backend/app/schemas/estimator.py` — `kind`-discriminated input union (with shared
+  supporting-cost fields), `CompareRequest` (exactly two alternatives + migration cost),
+  response payload models, and the illustrative-pricing disclaimer constant.
+- `backend/app/api/v1/estimator.py` — routes for `/estimate`, `/compare`,
+  `/architectures`; service `ValueError`s become envelope-consistent 422 responses
+  with code `UNSUPPORTED_CONFIGURATION`.
+- `backend/tests/test_estimator.py` — 31 service-level tests.
+- `backend/tests/test_api/test_estimator.py` — 16 route tests.
+
+**Files modified (documentation + router):**
+- `backend/app/api/v1/router.py` — estimator router registered under `/estimator`.
+- `TASKS.md`, `DEVELOPMENT_LOG.md` (this entry), `docs/DEVELOPMENT_ROADMAP.md`,
+  `docs/API_DOCUMENTATION.md` (estimator section rewritten to the implemented contract;
+  `UNSUPPORTED_CONFIGURATION` added to the error-code table), `docs/SYSTEM_DESIGN.md`
+  (estimator formulas section aligned with the implemented inputs and comparison
+  semantics), `ARCHITECTURE.md` (route/schema/service/test entries marked realized),
+  `PROJECT_CONTEXT.md`, `README.md`, `docs/handoffs/LATEST_HANDOFF.md`.
+
+**Calculation highlights (hand-verified against catalog values):**
+- EC2 t3.medium × 2, 730 h/month, 100 GB gp3, 50 GB egress → monthly $82.49,
+  annual $989.87 (compute 67.744 + storage 9.28 + transfer 5.465).
+- Lambda 1M invocations, 512 MB, 200 ms → monthly $1.87, annual $22.40
+  (GB-seconds 100,000 × $0.0000166667 + $0.20 requests); ms→s conversion done exactly once.
+- S3 Standard 100 GB → $2.50/month; Deep Archive 1,000 GB → $2.00/month; excluded
+  charges documented in assumptions.
+- RDS db.t3.medium, 730 h, 50 GB gp2 → monthly $64.21, annual $770.46.
+- Comparison (EC2 baseline vs Lambda target, $500 migration): savings $32.01/month,
+  annual $384.06, break-even 15.62 months, target first-year with migration $522.40;
+  identical alternatives and costlier targets return null break-even with
+  `no_recurring_savings`.
+
+**Verification performed:**
+1. Full backend suite: **236 passed, 0 failed, 2 warnings in 2.55s**
+   (189 pre-existing + 47 new: 31 service + 16 route).
+2. Live smoke tests against uvicorn (temporary script, deleted afterwards): all four
+   estimate kinds returned the exact amounts above with catalog-versioned pricing
+   sources and the illustrative disclaimer; `/compare` returned the savings/break-even
+   values above, the zero-savings case returned null break-even with
+   `no_recurring_savings`; `/architectures` listed 5 EC2 types, 4 Lambda memory options,
+   6 S3 classes, and 3 RDS classes; an unsupported instance type returned HTTP 422 with
+   the `UNSUPPORTED_CONFIGURATION` envelope.
+
+**Fixes during implementation:** `estimate_s3` initially read a wrong catalog key
+(`storage_per_gb_month` instead of `storage_per_gb_month_usd`) — corrected after the
+first suite run flagged it via KeyError; four service tests compared a returned
+`Decimal` against `pytest.approx(float)`, which raises `TypeError` — the assertions now
+convert the Decimal to float first.
+
+---
+
+
+
 ## 2026 — Phase 2: T2.2 — Optimizer Frontend COMPLETE (recovery session)
 
 **Branch:** `phase/1-foundation`

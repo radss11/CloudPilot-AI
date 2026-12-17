@@ -10,7 +10,7 @@
 |---|---|---|
 | Phase 1 | Foundation — backend scaffold + data files + frontend scaffold | ✅ Complete |
 | Phase 2 | Cloud Cost Optimizer — backend + frontend | ✅ Complete |
-| Phase 3 | Infrastructure Cost Estimator — backend + frontend | 🔄 Next (T3.1) |
+| Phase 3 | Infrastructure Cost Estimator — backend + frontend | ✅ Complete |
 | Phase 4 | ML (anomaly detection + forecasting) | ⬜ Deferred — evaluate before starting |
 | Phase 5 | Polish, testing, Docker, final documentation | ⬜ Not started |
 
@@ -150,23 +150,54 @@ T2.1 endpoints unchanged.
 
 ## Phase 3 — Infrastructure Cost Estimator
 
-### T3.1 — Backend: estimator service + API routes ⬜ NOT STARTED
+### T3.1 — Backend: estimator service + API routes ✅ COMPLETE
 
-`app/services/estimator_service.py` — EC2 and Lambda cost formulas driven by the
-T1.2 pricing catalog, plus S3 storage-class and basic RDS estimates, cost difference
-and break-even calculation.
-`app/api/v1/estimator.py` and `app/schemas/estimator.py`.
+Implemented and verified (backend suite: 236 passed, 0 failed; live smoke tests of all
+three endpoints returned values identical to the suite's expectations, including the
+422 `UNSUPPORTED_CONFIGURATION` envelope for an unknown instance type).
 
-**Key endpoints:**
-- `POST /api/v1/estimator/compare`
-- `GET /api/v1/estimator/architectures`
+**Files created:** `app/services/estimator_service.py`, `app/schemas/estimator.py`,
+`app/api/v1/estimator.py`, `tests/test_estimator.py` (31 tests),
+`tests/test_api/test_estimator.py` (16 tests).
+**Files modified:** `app/api/v1/router.py` (estimator router registered under `/estimator`).
 
-### T3.2 — Frontend: extend the existing frontend with the Estimator page ⬜ NOT STARTED
+**Behaviour:** EC2, Lambda, S3, and RDS estimates computed with `decimal.Decimal`
+(catalog floats converted via `str`; rounding to cents only at presentation, annual
+figures derived from unrounded monthly amounts). Inputs are a `kind`-discriminated
+union validated by Pydantic (hours ≤ 744/month, positive durations/invocations/storage,
+bounded counts). Unknown catalog configurations raise `ValueError`, surfaced as a 422
+envelope response with code `UNSUPPORTED_CONFIGURATION` and the supported-value list.
+Every estimate returns monthly/annual recurring cost, one-time cost, first-year total,
+line-item breakdown with rates and units, assumptions, currency/region, catalog
+versioned pricing sources, and the illustrative-pricing disclaimer. Comparisons take
+exactly two alternatives (baseline first, target second) with an explicit migration
+one-time cost: difference, percentage difference, lower-cost alternative, monthly and
+annual savings, target first-year total including migration, and break-even months —
+null with status `no_recurring_savings` for zero or negative savings. Supporting
+recurring/one-time costs are explicit input fields kept separate from primary estimates.
+`GET /estimator/architectures` exposes catalog-backed option lists, rates, and input
+field names for the T3.2 form.
 
-Build on the T1.4 scaffold — add the Estimator page to the existing `frontend/`
-application; do not create a second frontend. Workload input form with validation,
-per-option cost breakdown, assumptions panel, cost difference and break-even display,
-and the illustrative-pricing disclaimer.
+### T3.2 — Frontend: extend the existing frontend with the Estimator page ✅ COMPLETE
+
+Built on the T1.4/T2.2 frontend — no second frontend created. Verified: 46 frontend tests
+passing across 9 files, strict TypeScript typecheck passing, and production Vite build
+succeeding.
+
+**Files added/updated:** `src/api/client.ts` (`apiPost` + `client.test.ts` POST tests),
+`src/api/estimator.ts`, `src/types/api.ts` (estimator request/response interfaces),
+`src/components/estimator/` (`config.ts`, `ServiceSelector.tsx`, `ConfigForm.tsx`,
+`ComparisonForm.tsx`, `EstimateResults.tsx`, `CostBreakdown.tsx`,
+`ComparisonResults.tsx`, `PricingDisclaimer.tsx`), `src/pages/EstimatorPage.tsx`, and
+`src/pages/EstimatorPage.test.tsx` (17 tests).
+
+**Behaviour:** Individual estimate and two-alternative comparison tabs seeded from
+`GET /estimator/architectures`. Per-kind workload inputs (EC2, Lambda, S3, RDS) with
+client-side validation mirroring backend bounds (including `monthly_invocations` up to
+10,000,000,000 and non-negative migration cost feedback), stale-result indicators on
+edit, line-item cost breakdown table, side-by-side comparison cards (with neutral
+styling when recurring monthly costs are equal), break-even display, and prominent
+illustrative-pricing disclaimer.
 
 ---
 

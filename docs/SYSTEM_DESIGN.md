@@ -39,42 +39,86 @@ Sort by estimated savings descending. Omit recommendations below `SAVINGS_MIN_US
 
 ---
 
-## Infrastructure Cost Estimator (Phase 3)
+## Infrastructure Cost Estimator (implemented in T3.1)
 
-### Lambda Cost Formula
-
-```
-gb_seconds = monthly_requests × (duration_ms / 1000) × (memory_mb / 1024)
-compute_cost = gb_seconds × price_per_gb_second
-request_cost = (monthly_requests / 1_000_000) × price_per_million_requests
-monthly_cost = compute_cost + request_cost
-annual_cost = monthly_cost × 12
-```
+All calculations run in `decimal.Decimal` (catalog floats converted via `str`); money is
+rounded to cents only for presentation, and annual figures derive from the unrounded
+monthly amounts. Rates come exclusively from the pricing catalogs via
+`backend/data/loader.py::load_pricing`.
 
 ### EC2 Cost Formula
 
 ```
-monthly_hours = hours_per_day × 30
-compute_cost = instance_count × monthly_hours × hourly_rate
-storage_cost = storage_gb × price_per_gb_month
-monthly_cost = compute_cost + storage_cost
-annual_cost = monthly_cost × 12
+compute_cost  = monthly_running_hours × instance_count × hourly_rate
+storage_cost  = storage_gb_total × gp3_price_per_gb_month   # storage_gb is total provisioned
+transfer_cost = data_transfer_out_gb × egress_price_per_gb
+monthly_recurring = compute + storage + transfer (+ extra_monthly_usd)
+annual_recurring  = monthly_recurring × 12
+first_year_total  = annual_recurring + one_time_usd
 ```
 
-### Break-even
+### Lambda Cost Formula
 
 ```
-monthly_savings = abs(option_a_monthly - option_b_monthly)
-break_even_months = transition_cost / monthly_savings  (null if savings = 0)
+duration_seconds = average_duration_ms / 1000                  # converted exactly once
+gb_seconds       = monthly_invocations × duration_seconds × memory_gb  # memory_gb from catalog
+compute_cost     = gb_seconds × price_per_gb_second
+request_cost     = (monthly_invocations / 1_000_000) × price_per_million_requests
+monthly_recurring = compute_cost + request_cost (+ extra_monthly_usd)
+annual_recurring  = monthly_recurring × 12
 ```
+
+The free tier is not applied; average duration is assumed constant.
+
+### S3 Cost Formula
+
+```
+storage_cost      = storage_gb × storage_per_gb_month_usd(storage_class)
+monthly_recurring = storage_cost (+ extra_monthly_usd)
+```
+
+Request charges, retrieval fees, Intelligent-Tiering monitoring, and minimum-duration
+surcharges are excluded and documented as such.
+
+### RDS Cost Formula
+
+```
+compute_cost = monthly_running_hours × instance_count × hourly_rate
+storage_cost = storage_gb_total × gp2_price_per_gb_month
+monthly_recurring = compute + storage (+ extra_monthly_usd)
+```
+
+Single-AZ MySQL on-demand; Multi-AZ, I/O, and backup charges are excluded and documented.
+
+### Comparison and Break-even (exactly two alternatives)
+
+```
+difference_usd      = target_monthly − baseline_monthly
+percent_difference  = difference / baseline_monthly × 100       (null if baseline = 0)
+monthly_savings_usd = baseline_monthly − target_monthly        (negative if target costs more)
+annual_savings_usd  = monthly_savings × 12
+target_first_year    = target_annual + target_one_time + migration_one_time
+break_even_months   = migration_one_time / monthly_savings     (only when savings > 0)
+```
+
+Zero or negative savings return `break_even_months = null` with status
+`no_recurring_savings` and an explanatory note. Migration cost stays one-time and never
+merges into recurring savings.
+
+### Validation
+
+Hours are capped at 744 per month; durations, invocations, storage, counts, and migration
+costs must satisfy their Pydantic constraints. Unsupported catalog configurations raise
+`ValueError`, surfaced as 422 `UNSUPPORTED_CONFIGURATION` listing the supported values.
 
 ### Assumptions and Disclaimers
 
 Every estimate response includes:
-- The catalog version used.
+- Catalog-versioned pricing sources (e.g. `ec2_pricing v1.0.0 — illustrative demo values`).
 - All input assumptions.
-- The formulas applied.
-- A disclaimer: "These are illustrative demo values. Not official AWS prices."
+- The formulas applied, as line-item breakdown details with units and rates.
+- A disclaimer: "Prices are illustrative demo values for portfolio use only; not official AWS prices."
+- Currency (USD), region (ap-south-1), and one-time versus recurring separation.
 
 ---
 

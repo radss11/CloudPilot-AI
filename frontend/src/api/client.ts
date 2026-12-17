@@ -30,14 +30,11 @@ function buildQuery(params?: Record<string, string | number | undefined>): strin
   return pairs.length > 0 ? `?${pairs.join('&')}` : '';
 }
 
-/** GET a backend endpoint and return the unwrapped `data` payload. */
-export async function apiGet<T>(
-  path: string,
-  params?: Record<string, string | number | undefined>,
-): Promise<T> {
+/** Perform a request, unwrap the envelope, and surface failures as ApiError. */
+async function request<T>(url: string, init: RequestInit): Promise<T> {
   let response: Response;
   try {
-    response = await fetch(`${baseUrl}${path}${buildQuery(params)}`);
+    response = await fetch(url, init);
   } catch {
     throw new ApiError('Could not reach the CloudPilot API. Is the backend running?');
   }
@@ -55,4 +52,21 @@ export async function apiGet<T>(
     );
   }
   return body.data;
+}
+
+/** GET a backend endpoint and return the unwrapped `data` payload. */
+export async function apiGet<T>(
+  path: string,
+  params?: Record<string, string | number | undefined>,
+): Promise<T> {
+  return request<T>(`${baseUrl}${path}${buildQuery(params)}`, { method: 'GET' });
+}
+
+/** POST a JSON body to a backend endpoint and return the unwrapped `data` payload. */
+export async function apiPost<T>(path: string, body: unknown): Promise<T> {
+  return request<T>(`${baseUrl}${path}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
 }
